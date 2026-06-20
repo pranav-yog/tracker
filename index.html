@@ -1,0 +1,1942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#F2D63B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="90 Day">
+<title>90 Day Programme · Indore</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23F2D63B'/%3E%3Ctext x='50' y='68' font-family='system-ui' font-size='52' font-weight='800' text-anchor='middle' fill='%231F2421'%3E90%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23F2D63B'/%3E%3Ctext x='50' y='68' font-family='system-ui' font-size='52' font-weight='800' text-anchor='middle' fill='%231F2421'%3E90%3C/text%3E%3C/svg%3E">
+<link rel="manifest" href='data:application/json;charset=utf-8,{"name":"90 Day Programme","short_name":"90 Day","description":"Athletic build · Indore","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"%23F8F7F2","theme_color":"%23F2D63B","icons":[{"src":"data:image/svg%2Bxml,%253Csvg xmlns=%2527http://www.w3.org/2000/svg%2527 viewBox=%25270 0 100 100%2527%253E%253Crect width=%2527100%2527 height=%2527100%2527 rx=%252720%2527 fill=%2527%2523F2D63B%2527/%253E%253Ctext x=%252750%2527 y=%252768%2527 font-family=%2527system-ui%2527 font-size=%252752%2527 font-weight=%2527800%2527 text-anchor=%2527middle%2527 fill=%2527%25231F2421%2527%253E90%253C/text%253E%253C/svg%253E","sizes":"192x192","type":"image/svg+xml","purpose":"any maskable"},{"src":"data:image/svg%2Bxml,%253Csvg xmlns=%2527http://www.w3.org/2000/svg%2527 viewBox=%25270 0 100 100%2527%253E%253Crect width=%2527100%2527 height=%2527100%2527 rx=%252720%2527 fill=%2527%2523F2D63B%2527/%253E%253Ctext x=%252750%2527 y=%252768%2527 font-family=%2527system-ui%2527 font-size=%252752%2527 font-weight=%2527800%2527 text-anchor=%2527middle%2527 fill=%2527%25231F2421%2527%253E90%253C/text%253E%253C/svg%253E","sizes":"512x512","type":"image/svg+xml","purpose":"any maskable"}]}'>
+<style>
+  :root {
+    --bg: #F8F7F2;
+    --surface: #FFFFFF;
+    --surface2: #FBF9F1;
+    --ink: #1F2421;
+    --ink2: #3A3F3C;
+    --muted: #717571;
+    --dim: #A8ABA5;
+    --lemon: #F2D63B;
+    --lemon-deep: #D4B81F;
+    --lemon-soft: #FBEFA8;
+    --mint: #9FD9C4;
+    --mint-deep: #5BB39A;
+    --mint-soft: #DCF0E8;
+    --coral: #E87B5C;
+    --coral-soft: #F8DDD2;
+    --border: #E5E2D9;
+    --border-strong: #C9C5B6;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; font-size: 15px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+  body { padding-bottom: 88px; min-height: 100vh; }
+  button { font-family: inherit; cursor: pointer; transition: transform 0.08s, opacity 0.15s, background 0.15s, color 0.15s; border: none; background: none; color: inherit; padding: 0; font-size: inherit; }
+  button:active { transform: scale(0.97); }
+  input, select, textarea { font-family: inherit; font-size: 15px; outline: none; }
+  ::selection { background: var(--lemon); color: var(--ink); }
+
+  /* Hide React loading flash */
+  #root:empty::before { content: "Loading…"; display: block; padding: 40px; text-align: center; color: var(--muted); }
+
+  /* ===== HEADER ===== */
+  .topbar { background: var(--ink); color: var(--bg); padding: 14px 18px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 50; }
+  .topbar h1 { margin: 0; font-size: 17px; font-weight: 700; letter-spacing: 0.01em; }
+  .topbar h1 .accent { color: var(--lemon); }
+  .topbar .dayInfo { font-size: 12px; opacity: 0.8; margin-top: 2px; }
+  .topbar .navArrows { display: flex; gap: 4px; }
+  .topbar .navArrows button { width: 36px; height: 36px; border-radius: 8px; background: rgba(255,255,255,0.08); color: var(--bg); font-size: 18px; font-weight: 600; display: flex; align-items: center; justify-content: center; }
+
+  /* ===== DAY HERO ===== */
+  .dayHero { background: var(--lemon); color: var(--ink); padding: 22px 20px 24px; }
+  .dayHero .row1 { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .dayHero .dayBig { font-size: 64px; font-weight: 800; line-height: 0.9; letter-spacing: -0.03em; }
+  .dayHero .dayBig small { font-size: 22px; color: var(--ink2); font-weight: 700; margin-left: 4px; }
+  .dayHero .titleStack { text-align: right; flex: 1; min-width: 0; }
+  .dayHero .titleType { font-size: 11.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.75; }
+  .dayHero .titleHeading { font-size: 22px; font-weight: 800; margin-top: 4px; line-height: 1.15; letter-spacing: -0.01em; }
+  .dayHero .titleSub { font-size: 13px; opacity: 0.75; margin-top: 2px; font-weight: 500; }
+  .dayHero .deloadBadge { display: inline-block; margin-top: 8px; background: var(--ink); color: var(--lemon); font-size: 10px; font-weight: 700; padding: 4px 10px; border-radius: 20px; letter-spacing: 0.08em; }
+  .dayHero .completeRow { margin-top: 16px; display: flex; gap: 8px; }
+  .dayHero .completeBtn { flex: 1; background: var(--ink); color: var(--lemon); padding: 12px 14px; border-radius: 10px; font-size: 13.5px; font-weight: 700; letter-spacing: 0.01em; }
+  .dayHero .completeBtn.done { background: var(--mint-deep); color: white; }
+
+  /* ===== TABS ===== */
+  .tabs { background: var(--bg); border-bottom: 1px solid var(--border); display: flex; overflow-x: auto; padding: 0 8px; gap: 2px; position: sticky; top: 64px; z-index: 40; scrollbar-width: none; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab { padding: 14px 14px 12px; font-size: 13px; font-weight: 600; color: var(--muted); border-bottom: 2.5px solid transparent; white-space: nowrap; transition: color 0.15s, border 0.15s; }
+  .tab.active { color: var(--ink); border-bottom-color: var(--ink); }
+
+  /* ===== STAT GRID ===== */
+  .statsGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 14px 14px 6px; }
+  .statCard { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 13px; }
+  .statCard .label { font-size: 10.5px; font-weight: 700; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; }
+  .statCard .value { font-size: 22px; font-weight: 800; line-height: 1.1; margin-top: 4px; letter-spacing: -0.02em; }
+  .statCard .target { font-size: 11px; color: var(--muted); margin-top: 2px; }
+  .statCard .bar { margin-top: 8px; height: 4px; background: var(--surface2); border-radius: 2px; overflow: hidden; }
+  .statCard .barFill { height: 100%; transition: width 0.3s; }
+  .statCard.good .value { color: var(--mint-deep); }
+  .statCard.good .barFill { background: var(--mint-deep); }
+  .statCard.warn .barFill { background: var(--lemon-deep); }
+  .statCard.bad .value { color: var(--coral); }
+  .statCard.bad .barFill { background: var(--coral); }
+
+  /* ===== SECTION ===== */
+  .section { background: var(--surface); margin: 12px 14px; border-radius: 14px; border: 1px solid var(--border); overflow: hidden; }
+  .secHead { padding: 16px 18px 12px; border-bottom: 1px solid var(--border); }
+  .secHead h2 { font-size: 16.5px; font-weight: 800; margin: 0; letter-spacing: -0.01em; }
+  .secHead .secSub { font-size: 12.5px; color: var(--muted); margin-top: 3px; }
+  .secBody { }
+
+  /* ===== EXERCISE ROW ===== */
+  .exRow { border-top: 1px solid var(--border); padding: 0 18px; }
+  .exRow:first-child { border-top: none; }
+  .exHead { display: flex; align-items: center; gap: 10px; padding: 14px 0; cursor: pointer; }
+  .exHead .exName { flex: 1; font-size: 14.5px; font-weight: 600; line-height: 1.3; min-width: 0; }
+  .exHead .exPresc { font-size: 12px; color: var(--muted); font-family: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, monospace; }
+  .exHead .exLoad { color: var(--ink); font-weight: 700; }
+  .exBadge { font-size: 10.5px; font-weight: 700; padding: 4px 9px; border-radius: 12px; letter-spacing: 0.04em; white-space: nowrap; }
+  .exBadge.done { background: var(--mint-soft); color: var(--mint-deep); }
+  .exBadge.replaced { background: var(--lemon-soft); color: var(--lemon-deep); }
+  .exBadge.skipped { background: var(--coral-soft); color: var(--coral); }
+  .exHead .chev { color: var(--dim); font-size: 11px; }
+  .exDetail { padding: 4px 0 18px; }
+  .exButtons { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin-bottom: 12px; }
+  .exBtn { padding: 9px 8px; border-radius: 8px; font-size: 12.5px; font-weight: 700; border: 1.5px solid var(--border); background: var(--surface); color: var(--ink); transition: all 0.15s; }
+  .exBtn.done.active { background: var(--mint-deep); color: white; border-color: var(--mint-deep); }
+  .exBtn.replaced.active { background: var(--lemon-deep); color: var(--ink); border-color: var(--lemon-deep); }
+  .exBtn.skipped.active { background: var(--coral); color: white; border-color: var(--coral); }
+  .exInputs { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+  .exInput label { display: block; font-size: 10px; color: var(--muted); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 4px; font-family: ui-monospace, monospace; }
+  .exInput input { width: 100%; padding: 9px 10px; background: var(--surface2); border: 1px solid var(--border); border-radius: 7px; font-size: 14px; font-weight: 600; font-family: ui-monospace, monospace; color: var(--ink); }
+  .exReplBox { margin-top: 8px; }
+  .exReplBox label { display: block; font-size: 10px; color: var(--muted); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 4px; font-family: ui-monospace, monospace; }
+  .exReplBox input { width: 100%; padding: 9px 10px; background: var(--surface2); border: 1px solid var(--border); border-radius: 7px; font-size: 13.5px; }
+  .restTimerBtn { display: inline-block; margin-top: 10px; background: var(--ink); color: var(--lemon); padding: 8px 14px; border-radius: 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; }
+
+  /* ===== MEAL SLOT ===== */
+  .mealSlot { border-top: 1px solid var(--border); padding: 14px 18px 18px; }
+  .mealSlot:first-child { border-top: none; }
+  .mealHead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; gap: 6px; flex-wrap: wrap; }
+  .mealTime { font-size: 11px; font-weight: 700; color: var(--coral); letter-spacing: 0.1em; text-transform: uppercase; }
+  .mealMacros { display: flex; gap: 5px; }
+  .macroPill { font-size: 11px; font-weight: 700; padding: 3px 9px; background: var(--surface2); border: 1px solid var(--border); border-radius: 10px; font-family: ui-monospace, monospace; }
+  .macroPill.abs { color: var(--mint-deep); background: var(--mint-soft); border-color: var(--mint-soft); }
+
+  .itemRow { padding: 9px 0; border-bottom: 1px dashed var(--border); }
+  .itemRow:last-child { border-bottom: none; }
+  .itemMain { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; cursor: pointer; }
+  .itemLeft { flex: 1; min-width: 0; }
+  .itemName { font-size: 13.5px; font-weight: 600; color: var(--ink); line-height: 1.35; }
+  .itemSub { font-size: 11.5px; color: var(--muted); margin-top: 2px; font-style: italic; }
+  .itemRight { text-align: right; }
+  .itemGrams { font-size: 13px; font-weight: 700; font-family: ui-monospace, monospace; }
+  .itemMacroPair { font-size: 10.5px; color: var(--muted); margin-top: 2px; font-family: ui-monospace, monospace; }
+  .itemMacroPair .pTotal { color: var(--ink); font-weight: 600; }
+  .itemMacroPair .pAbs { color: var(--mint-deep); font-weight: 600; }
+  .itemActs { display: flex; gap: 6px; margin-top: 7px; flex-wrap: wrap; }
+  .itemActBtn { padding: 6px 11px; font-size: 11.5px; font-weight: 700; border-radius: 6px; background: var(--surface2); border: 1px solid var(--border); color: var(--ink); letter-spacing: 0.01em; }
+  .itemActBtn.danger { color: var(--coral); }
+  .itemActBtn.primary { background: var(--ink); color: var(--lemon); border-color: var(--ink); }
+
+  .itemExp { padding: 10px 0 0; margin-top: 8px; border-top: 1px dotted var(--border); }
+  .itemExpRow { display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 380px) { .itemExpRow { grid-template-columns: 1fr 1.5fr; } }
+  .itemExpLabel { font-size: 10px; color: var(--muted); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 4px; display: block; font-family: ui-monospace, monospace; }
+  .itemExpInput { padding: 9px 11px; background: var(--surface2); border: 1px solid var(--border); border-radius: 7px; font-size: 14px; width: 100%; font-family: ui-monospace, monospace; }
+
+  .extraTag { display: inline-block; font-size: 9.5px; font-weight: 700; padding: 2px 6px; background: var(--lemon-soft); color: var(--lemon-deep); border-radius: 4px; letter-spacing: 0.06em; margin-right: 6px; }
+  .removeX { background: none; color: var(--muted); font-size: 18px; line-height: 1; padding: 2px 6px; margin-left: auto; }
+  .addExtraBtn { margin-top: 10px; width: 100%; padding: 10px 14px; font-size: 12.5px; font-weight: 700; color: var(--ink); background: var(--surface2); border: 1px dashed var(--border-strong); border-radius: 8px; }
+
+  /* ===== FOOD SEARCH PICKER ===== */
+  .foodPicker { margin-top: 10px; background: var(--surface2); border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
+  .foodSearch { width: 100%; padding: 10px 12px; background: var(--surface); border: 1.5px solid var(--border); border-radius: 8px; font-size: 14px; font-weight: 500; }
+  .foodSearch:focus { border-color: var(--ink); }
+  .foodResults { max-height: 220px; overflow-y: auto; margin-top: 8px; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; }
+  .foodResults:empty { display: none; }
+  .foodResult { padding: 10px 12px; border-bottom: 1px solid var(--border); cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .foodResult:last-child { border-bottom: none; }
+  .foodResult:active { background: var(--lemon-soft); }
+  .foodResult .frName { font-size: 13px; font-weight: 600; flex: 1; min-width: 0; }
+  .foodResult .frCat { font-size: 10.5px; color: var(--muted); margin-top: 2px; }
+  .foodResult .frP { font-size: 11.5px; color: var(--mint-deep); font-weight: 700; white-space: nowrap; font-family: ui-monospace, monospace; }
+  .foodAmt { display: flex; gap: 6px; align-items: center; margin-top: 10px; }
+  .foodAmt input { width: 80px; padding: 9px 10px; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; font-size: 14px; font-family: ui-monospace, monospace; }
+  .foodAmt button { background: var(--ink); color: var(--lemon); padding: 9px 18px; border-radius: 7px; font-size: 13px; font-weight: 700; }
+  .foodAmt button:disabled { opacity: 0.4; }
+  .customLink { margin-top: 8px; font-size: 12px; color: var(--mint-deep); text-decoration: underline; display: block; }
+
+  /* ===== ROUTINE ===== */
+  .routineGrid { padding: 8px 14px 16px; display: grid; grid-template-columns: 1fr; gap: 6px; }
+  @media (min-width: 480px) { .routineGrid { grid-template-columns: 1fr 1fr; } }
+  .routineItem { display: flex; align-items: center; gap: 11px; padding: 11px 13px; background: var(--surface); border: 1.5px solid var(--border); border-radius: 9px; text-align: left; }
+  .routineItem.checked { background: var(--mint-soft); border-color: var(--mint-deep); }
+  .routineBox { width: 22px; height: 22px; border: 1.5px solid var(--border-strong); border-radius: 5px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800; color: white; flex-shrink: 0; }
+  .routineItem.checked .routineBox { background: var(--mint-deep); border-color: var(--mint-deep); }
+  .routineLabel { font-size: 13px; font-weight: 600; line-height: 1.3; flex: 1; }
+
+  /* ===== WATER ===== */
+  .waterRow { padding: 16px 18px; }
+  .waterTop { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px; }
+  .waterCount { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; }
+  .waterUnit { font-size: 14px; color: var(--muted); font-weight: 600; }
+  .waterTarget { font-size: 12px; color: var(--muted); }
+  .waterButtons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; }
+  .waterBtn { padding: 14px 4px; background: var(--lemon); color: var(--ink); border-radius: 9px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.02em; }
+  .waterBtn.minus { background: var(--surface2); color: var(--muted); }
+  .waterDots { margin-top: 12px; display: flex; gap: 4px; flex-wrap: wrap; }
+  .waterDot { width: 14px; height: 18px; border-radius: 3px; background: var(--border); }
+  .waterDot.filled { background: var(--mint-deep); }
+
+  /* ===== REST TIMER MODAL ===== */
+  .timerOverlay { position: fixed; inset: 0; background: rgba(31,36,33,0.9); display: flex; align-items: center; justify-content: center; z-index: 100; padding: 20px; }
+  .timerBox { background: var(--surface); border-radius: 18px; padding: 30px 25px; max-width: 320px; width: 100%; text-align: center; }
+  .timerTitle { font-size: 12px; font-weight: 700; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; }
+  .timerBig { font-size: 72px; font-weight: 800; letter-spacing: -0.04em; color: var(--ink); margin: 14px 0; font-variant-numeric: tabular-nums; }
+  .timerControls { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-bottom: 12px; }
+  .timerCtrlBtn { padding: 10px 6px; background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; font-size: 13px; font-weight: 700; }
+  .timerCloseBtn { width: 100%; padding: 12px; background: var(--ink); color: var(--lemon); border-radius: 9px; font-weight: 700; font-size: 14px; }
+
+  /* ===== BOTTOM NAV ===== */
+  .bottomNav { position: fixed; bottom: 0; left: 0; right: 0; background: var(--surface); border-top: 1px solid var(--border); display: flex; padding: 8px 6px calc(8px + env(safe-area-inset-bottom)); z-index: 60; }
+  .bnItem { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 6px 4px; color: var(--muted); font-size: 10.5px; font-weight: 700; letter-spacing: 0.04em; }
+  .bnItem.active { color: var(--ink); }
+  .bnIcon { font-size: 20px; line-height: 1; }
+  .bnItem.active .bnIcon { color: var(--lemon-deep); }
+
+  /* ===== WEEK GRID ===== */
+  .weekList { padding: 12px 14px 20px; }
+  .weekBlock { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; margin-bottom: 11px; }
+  .weekBlockHead { display: flex; align-items: baseline; gap: 10px; margin-bottom: 10px; flex-wrap: wrap; }
+  .wbNum { font-size: 18px; font-weight: 800; color: var(--ink); }
+  .wbPhase { font-size: 10.5px; font-weight: 700; color: var(--coral); letter-spacing: 0.08em; text-transform: uppercase; }
+  .wbDeload { font-size: 9.5px; padding: 2px 7px; background: var(--lemon-soft); color: var(--lemon-deep); border-radius: 4px; font-weight: 800; letter-spacing: 0.06em; }
+  .wbProgress { margin-left: auto; font-size: 12px; color: var(--muted); font-weight: 700; font-family: ui-monospace, monospace; }
+  .wbDays { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+  .wbDay { padding: 7px 3px; border: 1px solid var(--border); border-radius: 6px; font-family: inherit; position: relative; text-align: center; }
+  .wbDay.current { background: var(--lemon-soft); border-color: var(--lemon); }
+  .wbDay.complete { background: var(--mint-soft); border-color: var(--mint-deep); }
+  .wbDayNum { font-size: 15px; font-weight: 800; line-height: 1; }
+  .wbDayDow { font-size: 9px; color: var(--muted); margin-top: 2px; font-family: ui-monospace, monospace; }
+  .wbDayType { font-size: 9px; color: var(--muted); margin-top: 2px; }
+  .wbDayCheck { position: absolute; top: 2px; right: 4px; font-size: 9px; color: var(--mint-deep); }
+
+  /* ===== FOOD DATABASE VIEW ===== */
+  .foodsHeader { padding: 14px 14px 6px; }
+  .foodSearchBig { width: 100%; padding: 12px 14px; background: var(--surface); border: 1.5px solid var(--border); border-radius: 10px; font-size: 14.5px; font-weight: 500; }
+  .foodsHelp { font-size: 12px; color: var(--muted); margin-top: 10px; padding: 0 4px; }
+  .foodCatBlock { margin: 14px 14px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+  .foodCatTitle { padding: 13px 16px 10px; font-size: 14px; font-weight: 800; color: var(--coral); letter-spacing: 0.04em; text-transform: uppercase; border-bottom: 1px solid var(--border); }
+  .foodTableHdr { display: grid; grid-template-columns: 1fr 60px 60px 28px; gap: 8px; padding: 8px 14px; font-size: 10px; font-weight: 700; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; background: var(--surface2); font-family: ui-monospace, monospace; }
+  .foodTableHdr .right { text-align: right; }
+  .foodEntry { display: grid; grid-template-columns: 1fr 60px 60px 28px; gap: 8px; padding: 11px 14px; border-top: 1px solid var(--border); align-items: center; font-size: 13.5px; }
+  .foodEntry .feName { font-weight: 500; }
+  .foodEntry .right { text-align: right; font-family: ui-monospace, monospace; font-size: 12.5px; font-weight: 600; }
+  .foodEntry .feP { color: var(--ink); }
+  .foodEntry .feC { color: var(--muted); }
+  .foodEntry .feEdit { background: var(--surface2); border: 1px solid var(--border); border-radius: 4px; font-size: 11px; padding: 4px 7px; font-weight: 700; color: var(--muted); }
+  .addFoodBtn { display: block; margin: 14px; width: calc(100% - 28px); padding: 13px; background: var(--ink); color: var(--lemon); border-radius: 10px; font-size: 13.5px; font-weight: 800; letter-spacing: 0.02em; }
+
+  /* ===== FOOD EDIT MODAL ===== */
+  .modal { position: fixed; inset: 0; background: rgba(31,36,33,0.5); z-index: 90; display: flex; align-items: flex-end; }
+  .modalCard { background: var(--surface); border-radius: 18px 18px 0 0; width: 100%; max-height: 88vh; overflow-y: auto; padding: 20px 18px calc(20px + env(safe-area-inset-bottom)); }
+  .modalCard h3 { font-size: 17px; font-weight: 800; margin: 0 0 14px; }
+  .formField { display: block; margin-bottom: 14px; }
+  .formField label { font-size: 10.5px; font-weight: 700; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; display: block; margin-bottom: 5px; font-family: ui-monospace, monospace; }
+  .formField input, .formField select { width: 100%; padding: 11px 12px; background: var(--surface2); border: 1.5px solid var(--border); border-radius: 8px; font-size: 14.5px; font-family: inherit; }
+  .formField input.mono { font-family: ui-monospace, monospace; }
+  .modalBtnRow { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+  .modalBtn { padding: 13px; border-radius: 9px; font-size: 14px; font-weight: 700; letter-spacing: 0.01em; }
+  .modalBtn.primary { background: var(--ink); color: var(--lemon); }
+  .modalBtn.danger { background: var(--coral-soft); color: var(--coral); }
+  .modalBtn.cancel { background: var(--surface2); color: var(--muted); border: 1px solid var(--border); }
+  .dupWarn { background: var(--coral-soft); color: var(--coral); padding: 10px 12px; border-radius: 8px; font-size: 13px; margin-bottom: 12px; font-weight: 600; }
+
+  /* ===== MEASUREMENTS / STATS PAGES ===== */
+  .measureCard { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin: 14px; }
+  .measureHead { font-size: 17px; font-weight: 800; margin-bottom: 14px; }
+  .measureGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+  .measureItem { background: var(--surface2); border: 1px solid var(--border); border-radius: 9px; padding: 11px 12px; }
+  .measureItem .mLbl { font-size: 10.5px; font-weight: 700; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; }
+  .measureItem .mVal { font-size: 20px; font-weight: 800; margin-top: 4px; font-family: ui-monospace, monospace; }
+  .measureItem .mDelta { font-size: 11px; margin-top: 2px; font-family: ui-monospace, monospace; font-weight: 600; }
+  .measureItem .mDelta.up { color: var(--mint-deep); }
+  .measureItem .mDelta.down { color: var(--coral); }
+  .logMeasureBtn { display: block; width: 100%; margin-top: 14px; padding: 12px; background: var(--lemon); color: var(--ink); border-radius: 10px; font-size: 13.5px; font-weight: 800; letter-spacing: 0.02em; }
+  .chart { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin: 14px; }
+  .chartTitle { font-size: 13px; font-weight: 700; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 10px; }
+
+  /* ===== PRs ===== */
+  .prList { padding: 8px 0; }
+  .prRow { display: flex; justify-content: space-between; align-items: center; padding: 12px 18px; border-bottom: 1px solid var(--border); gap: 12px; }
+  .prRow:last-child { border-bottom: none; }
+  .prName { font-size: 14px; font-weight: 600; flex: 1; }
+  .prDetail { font-size: 11.5px; color: var(--muted); margin-top: 3px; font-family: ui-monospace, monospace; }
+  .prValue { font-size: 18px; font-weight: 800; color: var(--ink); font-family: ui-monospace, monospace; }
+
+  /* ===== YOGA / PRANAYAM ===== */
+  .yogaSeq { padding: 14px 18px; }
+  .yogaStep { background: var(--surface2); border: 1px solid var(--border); border-radius: 10px; padding: 13px 15px; margin-bottom: 10px; }
+  .yogaStep .ysName { font-size: 14.5px; font-weight: 700; margin-bottom: 4px; }
+  .yogaStep .ysDur { font-size: 11px; color: var(--coral); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+  .yogaStep .ysDesc { font-size: 13px; color: var(--ink2); line-height: 1.55; margin-top: 6px; }
+  .yogaStep .ysBenefit { font-size: 11.5px; color: var(--muted); margin-top: 6px; font-style: italic; }
+
+  /* ===== WEEKLY SUMMARY ===== */
+  .summaryHead { padding: 16px 14px 8px; }
+  .summaryHead h2 { font-size: 22px; font-weight: 800; margin: 0; letter-spacing: -0.01em; }
+  .summaryHead .sh-sub { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .summaryGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; padding: 8px 14px 14px; }
+  .summaryCard { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 13px; }
+  .summaryCard .scLbl { font-size: 10.5px; font-weight: 700; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; }
+  .summaryCard .scVal { font-size: 22px; font-weight: 800; margin-top: 5px; letter-spacing: -0.02em; }
+  .summaryCard .scSub { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+
+  /* ===== STREAK CAL ===== */
+  .streakCal { padding: 14px; }
+  .streakCalHead { display: flex; justify-content: space-between; margin-bottom: 12px; }
+  .streakCalNum { font-size: 32px; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; }
+  .streakCalLbl { font-size: 11px; color: var(--muted); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 2px; }
+  .streakDots { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+  .streakDay { aspect-ratio: 1; border: 1px solid var(--border); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; color: var(--muted); }
+  .streakDay.complete { background: var(--mint-deep); color: white; border-color: var(--mint-deep); }
+  .streakDay.partial { background: var(--lemon-soft); color: var(--lemon-deep); border-color: var(--lemon); }
+  .streakDay.future { opacity: 0.3; }
+
+  /* ===== TOAST ===== */
+  .toast { position: fixed; bottom: 100px; left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--lemon); padding: 12px 18px; border-radius: 12px; font-size: 13.5px; font-weight: 700; box-shadow: 0 6px 24px rgba(0,0,0,0.18); z-index: 100; animation: toastIn 0.25s ease-out; }
+  @keyframes toastIn { from { opacity: 0; transform: translateX(-50%) translateY(10px); } to { opacity: 1; transform: translateX(-50%) translateY(0); } }
+
+  /* ===== INSTALL HINT ===== */
+  .installHint { background: var(--lemon-soft); border: 1px solid var(--lemon); border-radius: 10px; margin: 14px; padding: 12px 14px; font-size: 13px; line-height: 1.5; }
+  .installHint .hintTitle { font-weight: 800; margin-bottom: 4px; }
+  .installHint .hintClose { float: right; color: var(--muted); font-size: 18px; line-height: 1; margin-top: -3px; padding: 0 4px; cursor: pointer; }
+
+  /* ===== HELPERS ===== */
+  .center { text-align: center; }
+  .muted { color: var(--muted); }
+  .ml-auto { margin-left: auto; }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+
+<!-- React via CDN, but cached via service worker for offline use after first load -->
+<script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+<script crossorigin src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+<!-- SERVICE WORKER REGISTRATION -->
+<script>
+if ("serviceWorker" in navigator) {
+  // Build service worker code as a blob so the whole app is one file
+  const swCode = `
+    const CACHE = "ninetyday-v1";
+    const FILES = ["./", "./index.html",
+      "https://unpkg.com/react@18/umd/react.production.min.js",
+      "https://unpkg.com/react-dom@18/umd/react-dom.production.min.js",
+      "https://unpkg.com/@babel/standalone/babel.min.js"];
+    self.addEventListener("install", e => {
+      e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, {cache: "reload"}))).catch(() => {})));
+      self.skipWaiting();
+    });
+    self.addEventListener("activate", e => {
+      e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))));
+      self.clients.claim();
+    });
+    self.addEventListener("fetch", e => {
+      if (e.request.method !== "GET") return;
+      e.respondWith(
+        caches.match(e.request).then(cached => {
+          if (cached) return cached;
+          return fetch(e.request).then(resp => {
+            if (resp && resp.status === 200) {
+              const clone = resp.clone();
+              caches.open(CACHE).then(c => c.put(e.request, clone)).catch(() => {});
+            }
+            return resp;
+          }).catch(() => cached);
+        })
+      );
+    });
+  `;
+  const swBlob = new Blob([swCode], { type: "application/javascript" });
+  const swUrl = URL.createObjectURL(swBlob);
+  navigator.serviceWorker.register(swUrl).catch(e => console.warn("SW reg failed:", e));
+}
+</script>
+
+<script type="text/babel" data-presets="react">
+// ============================================================
+// FOOD DATABASE — 217 foods, all with bioavailability
+// ============================================================
+const PDCAAS = {
+  "Dairy": 0.95, "Egg": 1.00, "Soy": 0.91, "Dal/Legumes": 0.65, "Grains": 0.45,
+  "Breakfast": 0.55, "Sabzi": 0.55, "Salad": 0.60, "Fruit": 0.65, "Nuts/Seeds": 0.45,
+  "Snack": 0.55, "Beverage": 0.80, "Fats": 1.00, "Custom": 0.65,
+};
+
+const SEED_FOODS = {
+  moong_dal_raw: { name: "Moong dal · dry/raw", category: "Dal/Legumes", p: 24, c: 347 },
+  moong_dal_cooked: { name: "Moong dal · cooked katori", category: "Dal/Legumes", p: 7, c: 105 },
+  moong_dal_thick: { name: "Moong dal · cooked thick", category: "Dal/Legumes", p: 10, c: 145 },
+  moong_sprouts_raw: { name: "Moong sprouts · raw", category: "Dal/Legumes", p: 3, c: 30 },
+  moong_sprouts_steamed: { name: "Moong sprouts · steamed", category: "Dal/Legumes", p: 3.5, c: 35 },
+  moong_sprouts_sauteed: { name: "Moong sprouts · sauteed in oil", category: "Dal/Legumes", p: 3.5, c: 75 },
+  moong_whole_raw: { name: "Whole moong (sabut) · dry", category: "Dal/Legumes", p: 24, c: 347 },
+  moong_whole_boiled: { name: "Whole moong · boiled", category: "Dal/Legumes", p: 7, c: 105 },
+  moong_whole_sabzi: { name: "Whole moong sabzi", category: "Dal/Legumes", p: 8, c: 135 },
+  toor_dal_raw: { name: "Toor/Arhar dal · dry", category: "Dal/Legumes", p: 22, c: 343 },
+  toor_dal_cooked: { name: "Toor dal · cooked thin", category: "Dal/Legumes", p: 7.6, c: 108 },
+  toor_dal_thick: { name: "Toor dal · cooked thick", category: "Dal/Legumes", p: 11, c: 155 },
+  chana_dal_raw: { name: "Chana dal · dry", category: "Dal/Legumes", p: 19, c: 360 },
+  chana_dal_cooked: { name: "Chana dal · cooked", category: "Dal/Legumes", p: 8, c: 120 },
+  kala_chana_raw: { name: "Kala chana · dry/raw", category: "Dal/Legumes", p: 20, c: 364 },
+  kala_chana_soaked: { name: "Kala chana · soaked", category: "Dal/Legumes", p: 8, c: 145 },
+  kala_chana_boiled: { name: "Kala chana · boiled", category: "Dal/Legumes", p: 8.9, c: 164 },
+  kala_chana_sprouted: { name: "Kala chana · sprouted raw", category: "Dal/Legumes", p: 10, c: 121 },
+  kala_chana_sprouted_steamed: { name: "Kala chana sprouts · steamed", category: "Dal/Legumes", p: 11, c: 130 },
+  kala_chana_roasted: { name: "Bhuna chana · roasted dry", category: "Dal/Legumes", p: 18, c: 369 },
+  kala_chana_sabzi: { name: "Kala chana sabzi", category: "Dal/Legumes", p: 9, c: 195 },
+  white_chana_raw: { name: "Kabuli chana · dry", category: "Dal/Legumes", p: 19, c: 364 },
+  white_chana_boiled: { name: "White chana · boiled", category: "Dal/Legumes", p: 8.9, c: 164 },
+  chole_sabzi: { name: "Chole sabzi (Punjabi)", category: "Dal/Legumes", p: 8, c: 190 },
+  black_soybean_raw: { name: "Black soybean · dry", category: "Soy", p: 36, c: 380 },
+  black_soybean_soaked: { name: "Black soybean · soaked", category: "Soy", p: 18, c: 175 },
+  black_soybean_boiled: { name: "Black soybean · boiled", category: "Soy", p: 17, c: 173 },
+  black_soybean_sprouted: { name: "Black soybean · sprouted", category: "Soy", p: 13, c: 122 },
+  black_soybean_sabzi: { name: "Black soybean sabzi", category: "Soy", p: 17, c: 220 },
+  yellow_soybean_boiled: { name: "Yellow soybean · boiled", category: "Soy", p: 16.6, c: 173 },
+  soya_chunks_dry: { name: "Soya chunks · dry", category: "Soy", p: 52, c: 345 },
+  soya_chunks_cooked: { name: "Soya chunks · cooked sabzi", category: "Soy", p: 17, c: 140 },
+  tofu_firm: { name: "Tofu · firm", category: "Soy", p: 17, c: 144 },
+  rajma_raw: { name: "Rajma · dry", category: "Dal/Legumes", p: 23, c: 333 },
+  rajma_cooked: { name: "Rajma sabzi", category: "Dal/Legumes", p: 8.7, c: 127 },
+  urad_dal_raw: { name: "Urad dal · dry", category: "Dal/Legumes", p: 25, c: 341 },
+  masoor_dal_raw: { name: "Masoor dal · dry", category: "Dal/Legumes", p: 25, c: 358 },
+  besan_raw: { name: "Besan (gram flour) · dry", category: "Dal/Legumes", p: 22, c: 387 },
+  roti_plain: { name: "Roti / chapati · plain", category: "Grains", p: 7.9, c: 300 },
+  roti_with_ghee: { name: "Roti · with ghee", category: "Grains", p: 7.5, c: 370 },
+  paratha_plain: { name: "Paratha · plain", category: "Grains", p: 3.5, c: 360 },
+  paratha_aloo: { name: "Aloo paratha", category: "Grains", p: 5, c: 230 },
+  paratha_paneer: { name: "Paneer paratha", category: "Grains", p: 9, c: 295 },
+  paratha_methi: { name: "Methi paratha", category: "Grains", p: 5.5, c: 250 },
+  thepla_methi: { name: "Methi thepla", category: "Grains", p: 4, c: 280 },
+  rice_white_cooked: { name: "White rice · cooked", category: "Grains", p: 2.7, c: 130 },
+  rice_brown_cooked: { name: "Brown rice · cooked", category: "Grains", p: 2.6, c: 123 },
+  rice_jeera: { name: "Jeera rice", category: "Grains", p: 2.7, c: 155 },
+  rice_pulao: { name: "Veg pulao", category: "Grains", p: 3.5, c: 160 },
+  daliya_plain: { name: "Daliya · cooked", category: "Grains", p: 4, c: 110 },
+  daliya_veg: { name: "Veg daliya", category: "Grains", p: 4.5, c: 135 },
+  daliya_meetha: { name: "Meetha daliya (with milk)", category: "Grains", p: 5, c: 165 },
+  oats_water: { name: "Oats · cooked with water", category: "Grains", p: 2.4, c: 71 },
+  oats_milk: { name: "Oats · cooked with milk", category: "Grains", p: 5, c: 110 },
+  ragi_porridge: { name: "Ragi porridge", category: "Grains", p: 3, c: 110 },
+  ragi_roti: { name: "Ragi roti", category: "Grains", p: 7, c: 320 },
+  bajra_roti: { name: "Bajra roti", category: "Grains", p: 11, c: 290 },
+  jowar_roti: { name: "Jowar roti", category: "Grains", p: 10, c: 280 },
+  missi_roti: { name: "Missi roti (besan+atta)", category: "Grains", p: 11, c: 310 },
+  bread_brown: { name: "Brown bread · 1 slice", category: "Grains", p: 12, c: 247 },
+  bread_multigrain: { name: "Multigrain bread", category: "Grains", p: 12, c: 250 },
+  poha_plain: { name: "Poha · plain with peanuts", category: "Breakfast", p: 4, c: 180 },
+  poha_veg: { name: "Veg poha", category: "Breakfast", p: 5, c: 200 },
+  upma_plain: { name: "Upma · plain rava", category: "Breakfast", p: 3, c: 112 },
+  upma_veg: { name: "Veg upma", category: "Breakfast", p: 4, c: 130 },
+  upma_oats: { name: "Oats upma · veg", category: "Breakfast", p: 5, c: 120 },
+  sabudana_khichdi: { name: "Sabudana khichdi", category: "Breakfast", p: 2.5, c: 165 },
+  besan_chilla_plain: { name: "Besan chilla · plain", category: "Breakfast", p: 14, c: 200 },
+  besan_chilla_veg: { name: "Besan chilla · vegetable", category: "Breakfast", p: 13, c: 195 },
+  moong_chilla: { name: "Moong dal chilla", category: "Breakfast", p: 15, c: 185 },
+  oats_chilla: { name: "Oats chilla · savoury", category: "Breakfast", p: 8, c: 180 },
+  idli_plain: { name: "Idli · plain", category: "Breakfast", p: 2, c: 60 },
+  idli_rava: { name: "Rava idli", category: "Breakfast", p: 4, c: 130 },
+  dosa_plain: { name: "Plain dosa", category: "Breakfast", p: 4, c: 165 },
+  dosa_masala: { name: "Masala dosa", category: "Breakfast", p: 5, c: 250 },
+  dosa_ragi: { name: "Ragi dosa", category: "Breakfast", p: 5, c: 145 },
+  uttapam_veg: { name: "Veg uttapam", category: "Breakfast", p: 5, c: 180 },
+  paniyaram: { name: "Paniyaram", category: "Breakfast", p: 4, c: 190 },
+  khichdi_plain: { name: "Khichdi · plain", category: "Breakfast", p: 5, c: 140 },
+  khichdi_veg: { name: "Veg khichdi", category: "Breakfast", p: 5.5, c: 150 },
+  milk_full_fat: { name: "Cow milk · full fat", category: "Dairy", p: 3.2, c: 65 },
+  milk_a2: { name: "A2 milk", category: "Dairy", p: 3.5, c: 65 },
+  milk_toned: { name: "Toned milk", category: "Dairy", p: 3, c: 45 },
+  milk_skim: { name: "Skim milk", category: "Dairy", p: 3.4, c: 35 },
+  buttermilk_thin: { name: "Buttermilk · thin", category: "Dairy", p: 1, c: 20 },
+  buttermilk_thick: { name: "Buttermilk · thick", category: "Dairy", p: 2.5, c: 50 },
+  curd_full_fat: { name: "Dahi · full fat", category: "Dairy", p: 4, c: 90 },
+  curd_low_fat: { name: "Dahi · low fat", category: "Dairy", p: 5, c: 50 },
+  curd_greek: { name: "Greek yogurt · plain", category: "Dairy", p: 10, c: 90 },
+  paneer_home: { name: "Paneer · homemade", category: "Dairy", p: 18, c: 265 },
+  paneer_market: { name: "Paneer · market", category: "Dairy", p: 20, c: 296 },
+  butter_white: { name: "White butter", category: "Dairy", p: 0.6, c: 717 },
+  ghee: { name: "Ghee", category: "Dairy", p: 0, c: 900 },
+  aloo_jeera: { name: "Aloo jeera", category: "Sabzi", p: 2.5, c: 110 },
+  aloo_gobhi: { name: "Aloo gobhi", category: "Sabzi", p: 3, c: 105 },
+  aloo_matar: { name: "Aloo matar", category: "Sabzi", p: 4, c: 115 },
+  aloo_palak: { name: "Aloo palak", category: "Sabzi", p: 3.5, c: 110 },
+  aloo_methi: { name: "Aloo methi", category: "Sabzi", p: 3, c: 115 },
+  bhindi_dry: { name: "Bhindi · dry sabzi", category: "Sabzi", p: 2.5, c: 95 },
+  bhindi_masala: { name: "Bhindi masala", category: "Sabzi", p: 2.5, c: 120 },
+  bhindi_aloo: { name: "Bhindi aloo", category: "Sabzi", p: 2.5, c: 130 },
+  baingan_bharta: { name: "Baingan bharta", category: "Sabzi", p: 2, c: 120 },
+  baingan_aloo: { name: "Baingan aloo", category: "Sabzi", p: 2, c: 115 },
+  lauki_sabzi: { name: "Lauki sabzi", category: "Sabzi", p: 1.5, c: 60 },
+  lauki_chana_dal: { name: "Lauki chana dal", category: "Sabzi", p: 6, c: 130 },
+  tinda_sabzi: { name: "Tinda sabzi", category: "Sabzi", p: 1.5, c: 70 },
+  tori_sabzi: { name: "Tori (ridge gourd)", category: "Sabzi", p: 1.5, c: 65 },
+  parwal_sabzi: { name: "Parwal sabzi", category: "Sabzi", p: 2, c: 80 },
+  karela_sabzi: { name: "Karela sabzi", category: "Sabzi", p: 2, c: 85 },
+  palak_sabzi: { name: "Palak sabzi", category: "Sabzi", p: 3, c: 75 },
+  palak_paneer: { name: "Palak paneer", category: "Sabzi", p: 10, c: 180 },
+  mixed_veg_dry: { name: "Mixed veg · dry", category: "Sabzi", p: 3, c: 110 },
+  mixed_veg_gravy: { name: "Mixed veg · gravy", category: "Sabzi", p: 3.5, c: 130 },
+  gobhi_matar: { name: "Gobhi matar", category: "Sabzi", p: 3.5, c: 95 },
+  matar_paneer: { name: "Matar paneer", category: "Sabzi", p: 10, c: 220 },
+  kaddu_sabzi: { name: "Kaddu sabzi", category: "Sabzi", p: 1, c: 75 },
+  kadhi_plain: { name: "Kadhi · plain", category: "Sabzi", p: 4, c: 95 },
+  kadhi_pakora: { name: "Kadhi pakora", category: "Sabzi", p: 5, c: 145 },
+  salad_green: { name: "Green salad", category: "Salad", p: 1, c: 25 },
+  salad_carrot_beetroot: { name: "Carrot-beetroot salad", category: "Salad", p: 1.2, c: 45 },
+  sprouts_chaat_moong: { name: "Moong sprouts chaat", category: "Salad", p: 5, c: 90 },
+  sprouts_chaat_mixed: { name: "Mixed sprouts chaat", category: "Salad", p: 6, c: 100 },
+  cucumber: { name: "Cucumber raw", category: "Salad", p: 0.7, c: 16 },
+  tomato_raw: { name: "Tomato raw", category: "Salad", p: 0.9, c: 18 },
+  onion_raw: { name: "Onion raw", category: "Salad", p: 1.1, c: 40 },
+  carrot_raw: { name: "Carrot raw", category: "Salad", p: 0.9, c: 41 },
+  beetroot_raw: { name: "Beetroot raw", category: "Salad", p: 1.6, c: 43 },
+  banana: { name: "Banana", category: "Fruit", p: 1.1, c: 89 },
+  apple: { name: "Apple", category: "Fruit", p: 0.3, c: 52 },
+  papaya: { name: "Papaya", category: "Fruit", p: 0.5, c: 43 },
+  guava: { name: "Guava", category: "Fruit", p: 2.6, c: 68 },
+  orange: { name: "Orange", category: "Fruit", p: 0.9, c: 47 },
+  pomegranate: { name: "Pomegranate seeds", category: "Fruit", p: 1.7, c: 83 },
+  watermelon: { name: "Watermelon", category: "Fruit", p: 0.6, c: 30 },
+  muskmelon: { name: "Muskmelon", category: "Fruit", p: 0.8, c: 34 },
+  grapes_green: { name: "Grapes · green", category: "Fruit", p: 0.7, c: 67 },
+  grapes_black: { name: "Grapes · black", category: "Fruit", p: 0.7, c: 67 },
+  mango: { name: "Mango", category: "Fruit", p: 0.8, c: 60 },
+  pineapple: { name: "Pineapple", category: "Fruit", p: 0.5, c: 50 },
+  chickoo: { name: "Chickoo (sapota)", category: "Fruit", p: 0.4, c: 83 },
+  pear: { name: "Pear", category: "Fruit", p: 0.4, c: 57 },
+  strawberry: { name: "Strawberries", category: "Fruit", p: 0.7, c: 32 },
+  mixed_fruit_bowl: { name: "Mixed fruit bowl", category: "Fruit", p: 1, c: 65 },
+  almonds_raw: { name: "Almonds · raw", category: "Nuts/Seeds", p: 21, c: 579 },
+  almonds_soaked: { name: "Almonds · soaked overnight", category: "Nuts/Seeds", p: 21, c: 575 },
+  almonds_roasted: { name: "Almonds · roasted dry", category: "Nuts/Seeds", p: 22, c: 600 },
+  almonds_salted: { name: "Almonds · salted", category: "Nuts/Seeds", p: 21, c: 600 },
+  walnuts_raw: { name: "Walnuts · raw", category: "Nuts/Seeds", p: 15, c: 654 },
+  walnuts_soaked: { name: "Walnuts · soaked", category: "Nuts/Seeds", p: 15, c: 645 },
+  cashew_raw: { name: "Cashews · raw", category: "Nuts/Seeds", p: 18, c: 553 },
+  cashew_roasted: { name: "Cashews · roasted", category: "Nuts/Seeds", p: 18, c: 574 },
+  pistachio_raw: { name: "Pistachio · raw", category: "Nuts/Seeds", p: 20, c: 562 },
+  pistachio_roasted: { name: "Pistachio · roasted", category: "Nuts/Seeds", p: 21, c: 571 },
+  raisins: { name: "Kishmish (raisins)", category: "Nuts/Seeds", p: 3.1, c: 299 },
+  dates_dry: { name: "Dates · dry", category: "Nuts/Seeds", p: 2.5, c: 282 },
+  dates_fresh: { name: "Dates · fresh", category: "Nuts/Seeds", p: 1.8, c: 277 },
+  figs_dry: { name: "Anjeer · dry", category: "Nuts/Seeds", p: 3.3, c: 249 },
+  peanuts_raw: { name: "Peanuts · raw", category: "Nuts/Seeds", p: 25.8, c: 567 },
+  peanuts_roasted_dry: { name: "Peanuts · dry roasted", category: "Nuts/Seeds", p: 25.8, c: 600 },
+  peanuts_roasted_oil: { name: "Peanuts · oil-roasted", category: "Nuts/Seeds", p: 25, c: 615 },
+  peanuts_boiled: { name: "Peanuts · boiled", category: "Nuts/Seeds", p: 13, c: 318 },
+  peanuts_sprouted: { name: "Peanuts · sprouted", category: "Nuts/Seeds", p: 13, c: 320 },
+  peanut_butter: { name: "Peanut butter · natural", category: "Nuts/Seeds", p: 25, c: 588 },
+  flaxseed_ground: { name: "Flaxseed · ground", category: "Nuts/Seeds", p: 18, c: 534 },
+  chia_seeds: { name: "Chia seeds", category: "Nuts/Seeds", p: 17, c: 486 },
+  pumpkin_seeds: { name: "Pumpkin seeds · roasted", category: "Nuts/Seeds", p: 30, c: 559 },
+  sunflower_seeds: { name: "Sunflower seeds", category: "Nuts/Seeds", p: 21, c: 584 },
+  sesame_seeds: { name: "Sesame (til) seeds", category: "Nuts/Seeds", p: 18, c: 573 },
+  watermelon_seeds: { name: "Watermelon seeds · roasted", category: "Nuts/Seeds", p: 28, c: 557 },
+  makhana_plain: { name: "Makhana · plain roasted", category: "Snack", p: 9.7, c: 347 },
+  makhana_ghee: { name: "Makhana · roasted in ghee", category: "Snack", p: 9, c: 420 },
+  bhuna_chana: { name: "Bhuna chana", category: "Snack", p: 18, c: 369 },
+  peanut_chikki: { name: "Peanut chikki", category: "Snack", p: 8, c: 450 },
+  til_chikki: { name: "Til chikki", category: "Snack", p: 10, c: 480 },
+  besan_ladoo: { name: "Besan ladoo", category: "Snack", p: 5, c: 400 },
+  motichoor_ladoo: { name: "Motichoor ladoo", category: "Snack", p: 4, c: 420 },
+  dhokla: { name: "Dhokla", category: "Snack", p: 5, c: 160 },
+  khaman: { name: "Khaman", category: "Snack", p: 6, c: 180 },
+  dahi_bhalla: { name: "Dahi bhalla", category: "Snack", p: 6, c: 210 },
+  samosa: { name: "Samosa · 1 piece", category: "Snack", p: 5, c: 308 },
+  kachori: { name: "Kachori · 1 piece", category: "Snack", p: 6, c: 360 },
+  pakora_mixed: { name: "Pakora · mixed", category: "Snack", p: 6, c: 320 },
+  poha_namkeen: { name: "Poha namkeen", category: "Snack", p: 6, c: 480 },
+  chivda_diet: { name: "Diet chivda", category: "Snack", p: 7, c: 380 },
+  papad_roasted: { name: "Papad · roasted", category: "Snack", p: 18, c: 250 },
+  papad_fried: { name: "Papad · fried", category: "Snack", p: 17, c: 370 },
+  black_coffee: { name: "Black coffee", category: "Beverage", p: 0.3, c: 2 },
+  coffee_milk: { name: "Coffee · milk + sugar", category: "Beverage", p: 1.5, c: 65 },
+  green_tea: { name: "Green tea", category: "Beverage", p: 0, c: 1 },
+  black_tea: { name: "Black tea", category: "Beverage", p: 0, c: 2 },
+  chai_milk: { name: "Chai · milk + sugar", category: "Beverage", p: 1.5, c: 65 },
+  chai_no_sugar: { name: "Chai · no sugar", category: "Beverage", p: 1.5, c: 40 },
+  herbal_tea: { name: "Herbal tea", category: "Beverage", p: 0, c: 5 },
+  lemon_water: { name: "Nimbu paani · plain", category: "Beverage", p: 0.3, c: 10 },
+  lemon_water_sugar: { name: "Nimbu paani · sugar", category: "Beverage", p: 0.3, c: 40 },
+  coconut_water: { name: "Coconut water", category: "Beverage", p: 0.7, c: 20 },
+  lassi_sweet: { name: "Sweet lassi", category: "Beverage", p: 3, c: 110 },
+  lassi_salted: { name: "Salted lassi", category: "Beverage", p: 3, c: 60 },
+  banana_shake: { name: "Banana shake", category: "Beverage", p: 3.5, c: 105 },
+  protein_shake_whey: { name: "Whey protein · 1 scoop", category: "Beverage", p: 80, c: 380 },
+  oil_mustard: { name: "Mustard oil", category: "Fats", p: 0, c: 884 },
+  oil_groundnut: { name: "Groundnut oil", category: "Fats", p: 0, c: 884 },
+  oil_olive: { name: "Olive oil", category: "Fats", p: 0, c: 884 },
+};
+
+function buildFood(raw) {
+  const factor = PDCAAS[raw.category] !== undefined ? PDCAAS[raw.category] : 0.65;
+  return { ...raw, pAbs: Math.round(raw.p * factor * 10) / 10, pdcaas: factor };
+}
+
+// ============================================================
+// PROGRAM SCHEDULE (90 days, 3 phases, deload weeks)
+// ============================================================
+const PHASES = [
+  { id: 1, name: "FOUNDATION", weeks: [1,2,3,4] },
+  { id: 2, name: "BUILD", weeks: [5,6,7,8] },
+  { id: 3, name: "PEAK", weeks: [9,10,11,12,13] },
+];
+const getPhase = (w) => PHASES.find(p => p.weeks.includes(w)) || PHASES[2];
+function progLoad(base, week, inc) {
+  const deloads = [4, 8, 13];
+  if (deloads.includes(week)) {
+    const prev = base + (week - 2) * inc;
+    return Math.round((prev * 0.85) / 2.5) * 2.5;
+  }
+  const passed = deloads.filter(d => d < week).length;
+  return Math.round((base + (week - 1 - passed) * inc) / 2.5) * 2.5;
+}
+const LD = {
+  bench: w => progLoad(50, w, 1.25), squat: w => progLoad(50, w, 1.5),
+  row: w => progLoad(40, w, 1.25), ohp: w => progLoad(30, w, 1),
+  incline: w => progLoad(18, w, 0.75), rdl: w => progLoad(40, w, 1.25),
+  deadlift: w => progLoad(60, w, 1.5), closeGrip: w => progLoad(35, w, 1),
+  goblet: w => progLoad(16, w, 0.5),
+};
+
+function buildSchedule() {
+  const out = []; let n = 0;
+  for (let w = 1; w <= 13 && n < 90; w++) {
+    const phase = getPhase(w);
+    const isDeload = [4, 8, 13].includes(w);
+    for (let dow = 1; dow <= 7 && n < 90; dow++) {
+      n++;
+      const d = { n, w, dow, phase, isDeload };
+      if (dow === 1) {
+        d.type = "Push"; d.heading = "Push Day"; d.subheading = "Chest · Shoulders · Triceps";
+        d.exercises = [
+          { id: "bench", name: "Barbell Bench Press", sets: 4, reps: "6-8", load: `${LD.bench(w)} kg`, trackPR: true },
+          { id: "incline", name: "Incline Dumbbell Press", sets: 3, reps: "8-10", load: `${LD.incline(w)} kg/side` },
+          { id: "ohp", name: "Overhead Press", sets: 4, reps: "6-8", load: `${LD.ohp(w)} kg`, trackPR: true },
+          { id: "dips", name: isDeload ? "Push-ups" : "Parallel Bar Dips", sets: 3, reps: "AMRAP 10-15" },
+          { id: "lateral", name: "Dumbbell Lateral Raise", sets: 3, reps: "12-15" },
+          { id: "triceps", name: "Triceps Rope Pushdown", sets: 3, reps: "12-15" },
+          { id: "hlr", name: "Hanging Leg Raise", sets: 3, reps: "10-15" },
+          { id: "plank", name: "Plank", sets: 3, reps: "45-60s" },
+        ];
+      } else if (dow === 2) {
+        d.type = "Pull"; d.heading = "Pull Day"; d.subheading = "Back · Biceps";
+        d.exercises = [
+          { id: "pullups", name: "Pull-ups", sets: 4, reps: "AMRAP 6-10", trackPR: true },
+          { id: "row", name: "Bent-Over Row", sets: 4, reps: "8-10", load: `${LD.row(w)} kg`, trackPR: true },
+          { id: "cablerow", name: "Seated Cable Row", sets: 3, reps: "10-12" },
+          { id: "facepull", name: "Face Pulls", sets: 3, reps: "15-20" },
+          { id: "curl", name: "DB Bicep Curl", sets: 3, reps: "10-12" },
+          { id: "hammer", name: "Hammer Curl", sets: 3, reps: "10-12" },
+          { id: "woodchop", name: "Cable Woodchopper", sets: 3, reps: "12/side" },
+          { id: "deadbug", name: "Dead Bug", sets: 3, reps: "10/side" },
+        ];
+      } else if (dow === 3) {
+        d.type = "Legs"; d.heading = "Leg Day"; d.subheading = "Squat focus · flat-feet prep";
+        d.exercises = [
+          { id: "squat", name: "Barbell Back Squat", sets: 4, reps: "6-8", load: `${LD.squat(w)} kg`, trackPR: true },
+          { id: "rdl", name: "Romanian Deadlift", sets: 3, reps: "8-10", load: `${LD.rdl(w)} kg` },
+          { id: "legpress", name: "Leg Press", sets: 3, reps: "10-12" },
+          { id: "lunge", name: "Walking Lunges", sets: 3, reps: "12/leg" },
+          { id: "calf", name: "Standing Calf Raise · slow", sets: 4, reps: "15-20" },
+          { id: "tib", name: "Tibialis Raise", sets: 3, reps: "15-20" },
+          { id: "shortfoot", name: "Short-foot drill · barefoot", sets: 3, reps: "30s hold" },
+        ];
+      } else if (dow === 4) {
+        d.type = "Conditioning"; d.heading = "Conditioning"; d.subheading = "FitPass HIIT / Functional";
+        const b = phase.id === 1
+          ? ["Warm-up · 5 min", "Agility ladder · 4 patterns × 3", "Battle ropes · 20on/40off × 6", "Sled push or incline walk · 4 × 30m", "Cool down + stretch"]
+          : phase.id === 2
+          ? ["Warm-up · 5 min", "Sprint intervals · 20m × 6 (full recovery)", "Battle ropes · 20on/40off × 8", "Box step-ups · 3 × 10/leg low box", "KB swings · 4 × 15", "Cool down"]
+          : ["Warm-up · 5 min", "Sprint intervals · 25-30m × 8", "Low box jumps · 3 × 8 (only if pain-free)", "Battle ropes · 30on/30off × 8", "Agility ladder × 4 × 3 fast", "Farmer's carry · 4 × 30m", "Cool down"];
+        d.exercises = b.map((x, i) => ({ id: `cond${i}`, name: x, sets: 1, reps: "complete" }));
+      } else if (dow === 5) {
+        d.type = "Upper Power"; d.heading = "Upper Power"; d.subheading = "Push/Pull Hybrid";
+        d.exercises = [
+          { id: "closegrip", name: "Close-Grip Bench", sets: 3, reps: "8-10", load: `${LD.closeGrip(w)} kg` },
+          { id: "pullups2", name: "Pull-ups", sets: 4, reps: "AMRAP" },
+          { id: "ohp2", name: "Overhead Press", sets: 3, reps: "6-8", load: `${Math.round((LD.ohp(w)*0.85)/2.5)*2.5} kg` },
+          { id: "cablerow2", name: "Seated Cable Row", sets: 3, reps: "10-12" },
+          { id: "lateral2", name: "DB Lateral Raise", sets: 3, reps: "12-15" },
+          { id: "facepull2", name: "Face Pulls", sets: 3, reps: "15-20" },
+          { id: "pallof", name: "Pallof Press", sets: 3, reps: "10/side" },
+        ];
+      } else if (dow === 6) {
+        d.type = "Legs + Yoga"; d.heading = "Leg Day + Yoga"; d.subheading = "Deadlift + studio yoga";
+        d.exercises = [
+          { id: "deadlift", name: "Conventional Deadlift", sets: 3, reps: "5", load: `${LD.deadlift(w)} kg`, trackPR: true },
+          { id: "goblet", name: "Goblet Squat", sets: 3, reps: "10-12", load: `${LD.goblet(w)} kg` },
+          { id: "legcurl", name: "Leg Curl", sets: 3, reps: "12-15" },
+          { id: "calf2", name: "Calf Raise · slow", sets: 4, reps: "15-20" },
+          { id: "tib2", name: "Tibialis Raise", sets: 3, reps: "15-20" },
+          { id: "yoga", name: "FitPass Power Yoga · 60 min", sets: 1, reps: "session" },
+        ];
+      } else {
+        d.type = "Rest"; d.heading = "Active Recovery"; d.subheading = "Rest day";
+        d.exercises = [
+          { id: "walk", name: "Light walk · 20-30 min (optional)", sets: 1, reps: "optional" },
+          { id: "extrapranayam", name: "Extra pranayam · 10 min", sets: 1, reps: "optional" },
+        ];
+      }
+      out.push(d);
+    }
+  }
+  return out;
+}
+const SCHEDULE = buildSchedule();
+const DOW = ["","Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+
+// ============================================================
+// PRESCRIBED MEALS
+// ============================================================
+function mealsFor(day) {
+  const isDairy = day.dow === 1 || day.dow === 6 || day.dow === 7;
+  if (isDairy) return [
+    { slot: "Pre-breakfast", items: [{f:"almonds_soaked",g:8},{f:"walnuts_soaked",g:8}] },
+    { slot: "Breakfast", items: [{f:"sprouts_chaat_moong",g:200},{f:"milk_a2",g:250}] },
+    { slot: "Mid-morning", items: [{f:"mixed_fruit_bowl",g:200}] },
+    { slot: "Lunch", items: [{f:"roti_plain",g:80},{f:"chana_dal_cooked",g:200},{f:"kala_chana_sabzi",g:150},{f:"salad_green",g:100},{f:"ghee",g:10}] },
+    { slot: "Evening", items: [{f:"buttermilk_thin",g:250},{f:"bhuna_chana",g:30}] },
+    { slot: "Dinner", items: [{f:"roti_plain",g:80},{f:"moong_dal_cooked",g:200},{f:"black_soybean_sabzi",g:150},{f:"mixed_veg_dry",g:150}] },
+  ];
+  return [
+    { slot: "Pre-breakfast", items: [{f:"almonds_soaked",g:8},{f:"walnuts_soaked",g:8}] },
+    { slot: "Breakfast", items: [{f:"sprouts_chaat_moong",g:250},{f:"ghee",g:5}] },
+    { slot: "Mid-morning", items: [{f:"mixed_fruit_bowl",g:200}] },
+    { slot: "Lunch", items: [{f:"roti_plain",g:120},{f:"toor_dal_cooked",g:250},{f:"kala_chana_sabzi",g:150},{f:"salad_green",g:100},{f:"ghee",g:10}] },
+    { slot: "Evening", items: [{f:"bhuna_chana",g:30},{f:"black_coffee",g:200}] },
+    { slot: "Dinner", items: [{f:"roti_plain",g:80},{f:"black_soybean_sabzi",g:200},{f:"moong_dal_cooked",g:200},{f:"lauki_sabzi",g:150}] },
+  ];
+}
+
+// ============================================================
+// ROUTINE
+// ============================================================
+const ROUTINE = [
+  { id:"wake_water", label:"Drank 500ml water on waking" },
+  { id:"anulom_vilom", label:"Anulom Vilom · 10 rounds (morning)" },
+  { id:"bhastrika", label:"Bhastrika · 3 × 20 pumps (morning energy)" },
+  { id:"sheetali_bhramari", label:"Sheetali / Bhramari · evening (mental freshness)" },
+  { id:"mobility", label:"Mobility / yoga · 15-20 min" },
+  { id:"ankle_calf", label:"Ankle / calf arch work (flat-feet)" },
+  { id:"hydration", label:"Hydration · ≥3.5 L water" },
+  { id:"sleep_target", label:"In bed before 12 AM" },
+];
+
+const YOGA_DAILY = [
+  { name: "Cat-Cow", dur: "10 reps", desc: "On all fours. Inhale: drop belly, lift chest. Exhale: round back, tuck chin. Slow.", benefit: "Spine mobility, opens chest before lifting." },
+  { name: "World's Greatest Stretch", dur: "5 each side", desc: "Lunge with right leg forward, right hand on floor, left arm to ceiling. Switch.", benefit: "Opens hips, thoracic spine, hamstrings — all in one." },
+  { name: "Surya Namaskar (Sun Salutation)", dur: "4-6 rounds, slow", desc: "Classic 12-pose flow. Pranamasana → Hastauttanasana → Hastapadasana → Ashwa Sanchalanasana → Dandasana → Ashtanga Namaskara → Bhujangasana → Adho Mukha Svanasana → back through.", benefit: "Full-body warm-up, cardiovascular, every major joint." },
+  { name: "90/90 Hip Switch", dur: "8/side", desc: "Sit with one leg bent in front (90° at knee, 90° at hip), other leg behind. Switch slowly through center.", benefit: "Hip internal and external rotation — crucial for squat depth." },
+  { name: "Standing Forward Fold", dur: "60 sec hold", desc: "Feet hip-width, fold from hips, knees soft. Hang.", benefit: "Hamstrings, lower back release, calms nervous system." },
+  { name: "Vrikshasana (Tree)", dur: "30 sec each side", desc: "Stand on one foot, place other foot on inner thigh or calf (never knee). Hands at heart or overhead.", benefit: "Balance, proprioception — directly helps flat-foot stability." },
+];
+
+const PRANAYAM_MORNING = [
+  { name: "Anulom Vilom (Alternate Nostril)", dur: "5 min · 10 rounds", desc: "Sit tall. Right thumb closes right nostril, inhale left. Ring finger closes left, exhale right. Inhale right. Close right, exhale left. That is 1 round.", benefit: "Balances nervous system, oxygenates, calms mind." },
+  { name: "Bhastrika (Bellows Breath)", dur: "3 rounds × 20 pumps", desc: "Forceful inhale + exhale through nose, equal duration, belly pumping. 20 fast breaths, then deep hold 5 sec, release. Rest 30 sec. Repeat 3 times.", benefit: "Energizing, increases alertness, warms body for training." },
+];
+
+const PRANAYAM_EVENING = [
+  { name: "Bhramari (Bee Breath)", dur: "5 rounds", desc: "Inhale deeply. Close ears with thumbs, eyes with fingers. On exhale, hum like a bee (mmm) until breath ends. Feel vibration in skull.", benefit: "Reduces anxiety, mental noise, prepares for sleep. Best before bed." },
+  { name: "Sheetali (Cooling Breath)", dur: "5-10 rounds", desc: "Curl tongue into a tube (if you can), or part lips slightly. Inhale through tongue/mouth, feel cool air. Close mouth, exhale through nose.", benefit: "Cools body, calms anger and stress, ideal after a hot day in Indore." },
+  { name: "Sheetkari (Hissing Breath)", dur: "5-10 rounds", desc: "Teeth gently together, lips parted. Inhale through teeth with hissing sound. Close mouth, exhale through nose.", benefit: "Alternative to Sheetali if tongue won't curl. Same cooling effect." },
+];
+
+// ============================================================
+// INDEXEDDB PERSISTENCE
+// ============================================================
+const DB_NAME = "ninetyday";
+const DB_VERSION = 1;
+
+function openDb() {
+  return new Promise((res, rej) => {
+    const req = indexedDB.open(DB_NAME, DB_VERSION);
+    req.onupgradeneeded = (e) => {
+      const db = e.target.result;
+      if (!db.objectStoreNames.contains("kv")) db.createObjectStore("kv");
+    };
+    req.onsuccess = () => res(req.result);
+    req.onerror = () => rej(req.error);
+  });
+}
+
+async function dbGet(key) {
+  try {
+    const db = await openDb();
+    return new Promise((res, rej) => {
+      const tx = db.transaction("kv", "readonly");
+      const req = tx.objectStore("kv").get(key);
+      req.onsuccess = () => res(req.result);
+      req.onerror = () => rej(req.error);
+    });
+  } catch (e) { return null; }
+}
+
+async function dbSet(key, val) {
+  try {
+    const db = await openDb();
+    return new Promise((res, rej) => {
+      const tx = db.transaction("kv", "readwrite");
+      const req = tx.objectStore("kv").put(val, key);
+      req.onsuccess = () => res(true);
+      req.onerror = () => rej(req.error);
+    });
+  } catch (e) { return false; }
+}
+
+// ============================================================
+// MAIN APP
+// ============================================================
+const { useState, useEffect, useMemo, useRef } = React;
+
+function App() {
+  const [hasLoaded, setHasLoaded] = useState(false);
+  const [state, setState] = useState({
+    dayLogs: {},
+    foods: {}, // user-edited / custom foods (overlays SEED_FOODS)
+    measurements: [], // [{date, weight, chest, waist, hip, arm, thigh}]
+    water: {}, // { dayNum: mlInteger }
+    view: "today",
+    currentDay: 1,
+    showInstallHint: true,
+  });
+  const [toast, setToast] = useState(null);
+  const [timer, setTimer] = useState(null); // { secondsLeft, originalSeconds }
+  const [editFood, setEditFood] = useState(null); // { key, food, isNew }
+
+  // Load on mount
+  useEffect(() => {
+    (async () => {
+      const saved = await dbGet("state");
+      if (saved) {
+        setState(s => ({ ...s, ...saved }));
+        // Auto-select first incomplete day on first load
+        if (!saved.currentDay) {
+          const first = SCHEDULE.find(d => !saved.dayLogs?.[d.n]?.complete);
+          if (first) setState(s => ({ ...s, currentDay: first.n }));
+        }
+      }
+      setHasLoaded(true);
+    })();
+  }, []);
+
+  // Save on change
+  useEffect(() => {
+    if (hasLoaded) dbSet("state", state);
+  }, [state, hasLoaded]);
+
+  // Rest timer tick
+  useEffect(() => {
+    if (!timer || timer.secondsLeft <= 0) return;
+    const t = setTimeout(() => {
+      setTimer(prev => {
+        if (!prev) return null;
+        if (prev.secondsLeft <= 1) {
+          // beep with WebAudio
+          try {
+            const ctx = new (window.AudioContext || window.webkitAudioContext)();
+            const o = ctx.createOscillator(); const g = ctx.createGain();
+            o.connect(g); g.connect(ctx.destination);
+            o.frequency.value = 880; o.type = "sine"; g.gain.value = 0.18;
+            o.start(); setTimeout(() => { o.stop(); ctx.close(); }, 600);
+          } catch (e) {}
+          if (navigator.vibrate) navigator.vibrate([200, 100, 200, 100, 200]);
+          showToast("⏰ Rest complete");
+          return null;
+        }
+        return { ...prev, secondsLeft: prev.secondsLeft - 1 };
+      });
+    }, 1000);
+    return () => clearTimeout(t);
+  }, [timer]);
+
+  function showToast(msg) {
+    setToast(msg);
+    setTimeout(() => setToast(null), 2500);
+  }
+
+  // Merged food DB: seed + user overrides + customs
+  const foodDb = useMemo(() => {
+    const merged = {};
+    for (const [k, v] of Object.entries(SEED_FOODS)) merged[k] = buildFood(v);
+    for (const [k, v] of Object.entries(state.foods)) merged[k] = buildFood(v);
+    return merged;
+  }, [state.foods]);
+
+  // --- State updaters ---
+  const updateState = (fn) => setState(prev => fn(prev));
+  const updateDayLog = (dayNum, fn) => updateState(s => ({
+    ...s,
+    dayLogs: { ...s.dayLogs, [dayNum]: fn(s.dayLogs[dayNum] || { exercises: {}, meals: {}, routine: {} }) }
+  }));
+
+  if (!hasLoaded) return <div style={{ padding: 40, textAlign: "center" }}>Loading…</div>;
+
+  const day = SCHEDULE.find(d => d.n === state.currentDay) || SCHEDULE[0];
+  const dayLog = state.dayLogs[day.n] || { exercises: {}, meals: {}, routine: {} };
+  const prescribedMeals = mealsFor(day);
+
+  return (
+    <div>
+      <TopBar
+        day={day}
+        onPrev={() => updateState(s => ({ ...s, currentDay: Math.max(1, s.currentDay - 1) }))}
+        onNext={() => updateState(s => ({ ...s, currentDay: Math.min(90, s.currentDay + 1) }))}
+      />
+
+      {state.view === "today" && (
+        <TodayView
+          day={day} dayLog={dayLog} prescribedMeals={prescribedMeals} foodDb={foodDb}
+          state={state} updateState={updateState} updateDayLog={updateDayLog}
+          onStartTimer={(secs) => setTimer({ secondsLeft: secs, originalSeconds: secs })}
+          showToast={showToast}
+          onEditFood={setEditFood}
+        />
+      )}
+      {state.view === "week" && (
+        <WeekView state={state} updateState={updateState} />
+      )}
+      {state.view === "foods" && (
+        <FoodsView foodDb={foodDb} onEdit={setEditFood} />
+      )}
+      {state.view === "stats" && (
+        <StatsView state={state} updateState={updateState} foodDb={foodDb} showToast={showToast} />
+      )}
+      {state.view === "yoga" && (
+        <YogaView />
+      )}
+
+      <BottomNav view={state.view} setView={(v) => updateState(s => ({ ...s, view: v }))} />
+
+      {toast && <div className="toast">{toast}</div>}
+      {timer && <TimerOverlay timer={timer} setTimer={setTimer} />}
+      {editFood && <FoodEditModal entry={editFood} foodDb={foodDb} state={state} updateState={updateState} onClose={() => setEditFood(null)} showToast={showToast} />}
+    </div>
+  );
+}
+
+// ============================================================
+// TOP BAR
+// ============================================================
+function TopBar({ day, onPrev, onNext }) {
+  return (
+    <div className="topbar">
+      <div>
+        <h1>90 Day <span className="accent">·</span> Indore</h1>
+        <div className="dayInfo">Day {day.n} of 90 · W{day.w} · {DOW[day.dow]}</div>
+      </div>
+      <div className="navArrows">
+        <button onClick={onPrev} aria-label="Previous day">‹</button>
+        <button onClick={onNext} aria-label="Next day">›</button>
+      </div>
+    </div>
+  );
+}
+
+// ============================================================
+// BOTTOM NAV
+// ============================================================
+function BottomNav({ view, setView }) {
+  const items = [
+    { k: "today", icon: "●", label: "TODAY" },
+    { k: "week", icon: "▦", label: "DAYS" },
+    { k: "stats", icon: "↗", label: "STATS" },
+    { k: "yoga", icon: "✺", label: "YOGA" },
+    { k: "foods", icon: "▤", label: "FOODS" },
+  ];
+  return (
+    <div className="bottomNav">
+      {items.map(it => (
+        <button key={it.k} onClick={() => setView(it.k)} className={`bnItem ${view === it.k ? "active" : ""}`}>
+          <span className="bnIcon">{it.icon}</span>
+          <span>{it.label}</span>
+        </button>
+      ))}
+    </div>
+  );
+}
+
+// ============================================================
+// TODAY VIEW
+// ============================================================
+function TodayView({ day, dayLog, prescribedMeals, foodDb, state, updateState, updateDayLog, onStartTimer, showToast, onEditFood }) {
+  const dayNum = day.n;
+
+  // Compute totals
+  const totals = useMemo(() => {
+    let p = 0, pAbs = 0, c = 0;
+    prescribedMeals.forEach((slot, si) => {
+      const sl = dayLog.meals?.[`s${si}`] || { items: {}, extras: [] };
+      slot.items.forEach((item, ii) => {
+        const il = sl.items?.[ii] || {};
+        if (il.skip) return;
+        const fk = il.subKey || item.f;
+        const g = il.actualG !== undefined ? il.actualG : item.g;
+        const f = foodDb[fk]; if (!f) return;
+        p += (f.p * g) / 100; pAbs += (f.pAbs * g) / 100; c += (f.c * g) / 100;
+      });
+      (sl.extras || []).forEach(ex => {
+        const f = foodDb[ex.foodKey]; if (!f) return;
+        p += (f.p * ex.grams) / 100; pAbs += (f.pAbs * ex.grams) / 100; c += (f.c * ex.grams) / 100;
+      });
+    });
+    return { p: Math.round(p * 10) / 10, pAbs: Math.round(pAbs * 10) / 10, c: Math.round(c) };
+  }, [dayLog, prescribedMeals, foodDb]);
+
+  const water = state.water[dayNum] || 0;
+  const PROTEIN_TARGET = 120;
+  const ABS_TARGET = 75;  // bioavailable target ~= 60% of total target
+  const CAL_LOW = 2300, CAL_HIGH = 2600;
+  const WATER_TARGET = 3500;
+
+  const wAdh = useMemo(() => {
+    if (!day.exercises) return { d: 0, t: 0 };
+    return {
+      d: day.exercises.filter(e => { const l = dayLog.exercises?.[e.id]; return l && (l.status === "done" || l.status === "replaced"); }).length,
+      t: day.exercises.length,
+    };
+  }, [day, dayLog]);
+
+  const rAdh = ROUTINE.filter(r => dayLog.routine?.[r.id]).length;
+
+  function toggleComplete() {
+    updateDayLog(dayNum, log => ({ ...log, complete: !log.complete }));
+  }
+
+  function logExercise(exId, status, details = {}) {
+    updateDayLog(dayNum, log => ({
+      ...log,
+      exercises: { ...log.exercises, [exId]: { ...log.exercises?.[exId], status, ...details } }
+    }));
+    // PR check
+    if (details.actualLoad) {
+      const ex = day.exercises.find(e => e.id === exId);
+      if (ex?.trackPR) {
+        const loadNum = parseFloat(details.actualLoad);
+        if (!isNaN(loadNum) && loadNum > 0) {
+          const reps = parseFloat(details.actualReps) || 0;
+          const prKey = `${ex.id}_${ex.name}`;
+          const existing = state.prs?.[prKey];
+          if (!existing || loadNum > existing.load || (loadNum === existing.load && reps > existing.reps)) {
+            updateState(s => ({
+              ...s,
+              prs: { ...(s.prs || {}), [prKey]: { name: ex.name, load: loadNum, reps, date: new Date().toISOString().slice(0, 10), dayNum } }
+            }));
+            showToast(`🏆 New PR! ${ex.name}: ${loadNum}kg`);
+          }
+        }
+      }
+    }
+  }
+
+  function logMealItem(si, ii, change) {
+    updateDayLog(dayNum, log => {
+      const meals = { ...log.meals };
+      const k = `s${si}`;
+      const sl = { ...(meals[k] || { items: {}, extras: [] }) };
+      sl.items = { ...sl.items, [ii]: { ...sl.items[ii], ...change } };
+      meals[k] = sl;
+      return { ...log, meals };
+    });
+  }
+
+  function addExtra(si, foodKey, grams) {
+    updateDayLog(dayNum, log => {
+      const meals = { ...log.meals };
+      const k = `s${si}`;
+      const sl = { ...(meals[k] || { items: {}, extras: [] }) };
+      sl.extras = [...(sl.extras || []), { foodKey, grams }];
+      meals[k] = sl;
+      return { ...log, meals };
+    });
+    showToast("Added to meal");
+  }
+
+  function removeExtra(si, ei) {
+    updateDayLog(dayNum, log => {
+      const meals = { ...log.meals };
+      const k = `s${si}`;
+      const sl = { ...(meals[k] || { items: {}, extras: [] }) };
+      sl.extras = (sl.extras || []).filter((_, i) => i !== ei);
+      meals[k] = sl;
+      return { ...log, meals };
+    });
+  }
+
+  function toggleRoutine(rId) {
+    updateDayLog(dayNum, log => ({
+      ...log,
+      routine: { ...log.routine, [rId]: !log.routine?.[rId] }
+    }));
+  }
+
+  function addWater(ml) {
+    updateState(s => ({ ...s, water: { ...s.water, [dayNum]: Math.max(0, (s.water[dayNum] || 0) + ml) } }));
+  }
+
+  return (
+    <>
+      <div className="dayHero">
+        <div className="row1">
+          <div className="dayBig">{day.n}<small>/90</small></div>
+          <div className="titleStack">
+            <div className="titleType">{day.type}{day.isDeload && " · DELOAD"}</div>
+            <div className="titleHeading">{day.heading}</div>
+            <div className="titleSub">{day.subheading}</div>
+          </div>
+        </div>
+        <div className="completeRow">
+          <button className={`completeBtn ${dayLog.complete ? "done" : ""}`} onClick={toggleComplete}>
+            {dayLog.complete ? "✓ Day Complete" : "Mark day complete"}
+          </button>
+        </div>
+      </div>
+
+      <div className="statsGrid">
+        <StatCard label="Total Protein" value={`${totals.p}g`} target={`/ ${PROTEIN_TARGET}g target`} pct={Math.min(100, (totals.p/PROTEIN_TARGET)*100)} status={totals.p >= PROTEIN_TARGET * 0.85 ? "good" : totals.p >= PROTEIN_TARGET * 0.6 ? "warn" : "bad"} />
+        <StatCard label="Absorbable" value={`${totals.pAbs}g`} target={`/ ${ABS_TARGET}g (PDCAAS)`} pct={Math.min(100, (totals.pAbs/ABS_TARGET)*100)} status={totals.pAbs >= ABS_TARGET * 0.85 ? "good" : "warn"} />
+        <StatCard label="Calories" value={`${totals.c}`} target={`/ ${CAL_LOW}-${CAL_HIGH}`} pct={Math.min(100, (totals.c/CAL_HIGH)*100)} status={totals.c >= CAL_LOW && totals.c <= CAL_HIGH + 200 ? "good" : "warn"} />
+        <StatCard label="Water" value={`${(water/1000).toFixed(1)}L`} target={`/ ${WATER_TARGET/1000}L`} pct={Math.min(100, (water/WATER_TARGET)*100)} status={water >= WATER_TARGET * 0.85 ? "good" : "warn"} />
+      </div>
+
+      <div className="section">
+        <div className="secHead">
+          <h2>Water</h2>
+          <div className="secSub">Tap to log. Quick +250 ml.</div>
+        </div>
+        <div className="waterRow">
+          <div className="waterTop">
+            <div>
+              <span className="waterCount">{(water/1000).toFixed(2)}</span>
+              <span className="waterUnit"> L</span>
+            </div>
+            <div className="waterTarget">Target: {WATER_TARGET/1000} L</div>
+          </div>
+          <div className="waterButtons">
+            <button className="waterBtn minus" onClick={() => addWater(-250)}>−250</button>
+            <button className="waterBtn" onClick={() => addWater(250)}>+250</button>
+            <button className="waterBtn" onClick={() => addWater(500)}>+500</button>
+            <button className="waterBtn" onClick={() => addWater(1000)}>+1000</button>
+          </div>
+        </div>
+      </div>
+
+      <div className="section">
+        <div className="secHead">
+          <h2>Workout</h2>
+          <div className="secSub">{wAdh.d}/{wAdh.t} exercises · tap to log actual sets, reps, weight</div>
+        </div>
+        <div className="secBody">
+          {day.exercises.map(ex => (
+            <ExerciseRow key={ex.id} ex={ex} log={dayLog.exercises?.[ex.id]} onLog={(s, d) => logExercise(ex.id, s, d)} onStartTimer={onStartTimer} />
+          ))}
+        </div>
+      </div>
+
+      <div className="section">
+        <div className="secHead">
+          <h2>Meals</h2>
+          <div className="secSub">Each item: tap to confirm, modify grams, substitute, skip, or add extras</div>
+        </div>
+        <div className="secBody">
+          {prescribedMeals.map((slot, si) => (
+            <MealSlot key={si} slot={slot} si={si} slotLog={dayLog.meals?.[`s${si}`] || { items: {}, extras: [] }} foodDb={foodDb} onLogItem={(ii, c) => logMealItem(si, ii, c)} onAddExtra={(fk, g) => addExtra(si, fk, g)} onRemoveExtra={(ei) => removeExtra(si, ei)} onEditFood={onEditFood} />
+          ))}
+        </div>
+      </div>
+
+      <div className="section">
+        <div className="secHead">
+          <h2>Daily routine</h2>
+          <div className="secSub">{rAdh}/{ROUTINE.length} done · the daily non-negotiables</div>
+        </div>
+        <div className="routineGrid">
+          {ROUTINE.map(r => (
+            <button key={r.id} onClick={() => toggleRoutine(r.id)} className={`routineItem ${dayLog.routine?.[r.id] ? "checked" : ""}`}>
+              <span className="routineBox">{dayLog.routine?.[r.id] && "✓"}</span>
+              <span className="routineLabel">{r.label}</span>
+            </button>
+          ))}
+        </div>
+      </div>
+    </>
+  );
+}
+
+function StatCard({ label, value, target, pct, status }) {
+  return (
+    <div className={`statCard ${status}`}>
+      <div className="label">{label}</div>
+      <div className="value">{value}</div>
+      <div className="target">{target}</div>
+      <div className="bar"><div className="barFill" style={{ width: `${pct}%` }} /></div>
+    </div>
+  );
+}
+
+// ============================================================
+// EXERCISE ROW
+// ============================================================
+function ExerciseRow({ ex, log, onLog, onStartTimer }) {
+  const [open, setOpen] = useState(false);
+  const [aSets, setASets] = useState(log?.actualSets || "");
+  const [aReps, setAReps] = useState(log?.actualReps || "");
+  const [aLoad, setALoad] = useState(log?.actualLoad || "");
+  const [repl, setRepl] = useState(log?.replacement || "");
+  const status = log?.status;
+
+  function commit(newStatus) {
+    onLog(newStatus, { actualSets: aSets, actualReps: aReps, actualLoad: aLoad, replacement: repl });
+  }
+
+  return (
+    <div className="exRow">
+      <div className="exHead" onClick={() => setOpen(!open)}>
+        <div style={{ flex: 1, minWidth: 0 }}>
+          <div className="exName">{ex.name}</div>
+          <div className="exPresc">{ex.sets} × {ex.reps}{ex.load && <> · <span className="exLoad">{ex.load}</span></>}</div>
+        </div>
+        {status && <span className={`exBadge ${status}`}>{status === "done" ? "✓ Done" : status === "replaced" ? "↻ Replaced" : "× Skipped"}</span>}
+        <span className="chev">{open ? "▴" : "▾"}</span>
+      </div>
+      {open && (
+        <div className="exDetail">
+          <div className="exButtons">
+            <button className={`exBtn done ${status === "done" ? "active" : ""}`} onClick={() => commit("done")}>Done</button>
+            <button className={`exBtn replaced ${status === "replaced" ? "active" : ""}`} onClick={() => commit("replaced")}>Replace</button>
+            <button className={`exBtn skipped ${status === "skipped" ? "active" : ""}`} onClick={() => onLog("skipped", {})}>Skip</button>
+          </div>
+          <div className="exInputs">
+            <div className="exInput"><label>Sets</label><input type="text" value={aSets} onChange={e => setASets(e.target.value)} onBlur={() => status && commit(status)} placeholder={String(ex.sets)} /></div>
+            <div className="exInput"><label>Reps</label><input type="text" value={aReps} onChange={e => setAReps(e.target.value)} onBlur={() => status && commit(status)} placeholder={ex.reps} /></div>
+            <div className="exInput"><label>Load (kg)</label><input type="text" value={aLoad} onChange={e => setALoad(e.target.value)} onBlur={() => status && commit(status)} placeholder={ex.load || "—"} /></div>
+          </div>
+          {status === "replaced" && (
+            <div className="exReplBox"><label>Replaced with</label><input type="text" value={repl} onChange={e => setRepl(e.target.value)} onBlur={() => commit("replaced")} placeholder="e.g. dumbbell press 20kg" /></div>
+          )}
+          <button className="restTimerBtn" onClick={() => onStartTimer(90)}>⏱ Start 90s rest</button>{" "}
+          <button className="restTimerBtn" onClick={() => onStartTimer(120)}>⏱ 2 min</button>{" "}
+          <button className="restTimerBtn" onClick={() => onStartTimer(180)}>⏱ 3 min</button>
+        </div>
+      )}
+    </div>
+  );
+}
+
+// ============================================================
+// MEAL SLOT
+// ============================================================
+function MealSlot({ slot, si, slotLog, foodDb, onLogItem, onAddExtra, onRemoveExtra, onEditFood }) {
+  const [showAdd, setShowAdd] = useState(false);
+
+  const macros = useMemo(() => {
+    let p = 0, pAbs = 0, c = 0;
+    slot.items.forEach((item, ii) => {
+      const il = slotLog.items?.[ii] || {};
+      if (il.skip) return;
+      const fk = il.subKey || item.f;
+      const g = il.actualG !== undefined ? il.actualG : item.g;
+      const f = foodDb[fk]; if (!f) return;
+      p += (f.p * g) / 100; pAbs += (f.pAbs * g) / 100; c += (f.c * g) / 100;
+    });
+    (slotLog.extras || []).forEach(ex => {
+      const f = foodDb[ex.foodKey]; if (!f) return;
+      p += (f.p * ex.grams) / 100; pAbs += (f.pAbs * ex.grams) / 100; c += (f.c * ex.grams) / 100;
+    });
+    return { p: Math.round(p * 10) / 10, pAbs: Math.round(pAbs * 10) / 10, c: Math.round(c) };
+  }, [slot, slotLog, foodDb]);
+
+  return (
+    <div className="mealSlot">
+      <div className="mealHead">
+        <div className="mealTime">{slot.slot}</div>
+        <div className="mealMacros">
+          <span className="macroPill">{macros.p}g P</span>
+          <span className="macroPill abs">{macros.pAbs}g abs</span>
+          <span className="macroPill">{macros.c} kcal</span>
+        </div>
+      </div>
+      {slot.items.map((item, ii) => (
+        <MealItem key={ii} item={item} itemLog={slotLog.items?.[ii] || {}} foodDb={foodDb} onLog={(c) => onLogItem(ii, c)} onEditFood={onEditFood} />
+      ))}
+      {(slotLog.extras || []).map((ex, ei) => {
+        const f = foodDb[ex.foodKey]; if (!f) return null;
+        const p = Math.round((f.p * ex.grams) / 100 * 10) / 10;
+        const c = Math.round((f.c * ex.grams) / 100);
+        return (
+          <div key={`ex${ei}`} className="itemRow">
+            <div className="itemMain">
+              <div className="itemLeft"><div className="itemName"><span className="extraTag">EXTRA</span>{f.name}</div></div>
+              <div className="itemRight">
+                <div className="itemGrams">{ex.grams}g</div>
+                <div className="itemMacroPair"><span className="pTotal">{p}g</span> · {c} kcal</div>
+              </div>
+              <button className="removeX" onClick={() => onRemoveExtra(ei)}>×</button>
+            </div>
+          </div>
+        );
+      })}
+      {showAdd ? (
+        <FoodPicker foodDb={foodDb} onPick={(fk, g) => { onAddExtra(fk, g); setShowAdd(false); }} onEditFood={onEditFood} onCancel={() => setShowAdd(false)} />
+      ) : (
+        <button className="addExtraBtn" onClick={() => setShowAdd(true)}>+ Add another food eaten in this meal</button>
+      )}
+    </div>
+  );
+}
+
+// ============================================================
+// MEAL ITEM
+// ============================================================
+function MealItem({ item, itemLog, foodDb, onLog, onEditFood }) {
+  const [open, setOpen] = useState(false);
+  const [showSub, setShowSub] = useState(false);
+  const food = foodDb[item.f];
+  if (!food) return null;
+
+  const usedKey = itemLog.subKey || item.f;
+  const usedFood = foodDb[usedKey] || food;
+  const usedG = itemLog.actualG !== undefined ? itemLog.actualG : item.g;
+  const subbed = itemLog.subKey && itemLog.subKey !== item.f;
+  const skipped = itemLog.skip;
+
+  const p = skipped ? 0 : Math.round((usedFood.p * usedG) / 100 * 10) / 10;
+  const pAbs = skipped ? 0 : Math.round((usedFood.pAbs * usedG) / 100 * 10) / 10;
+  const c = skipped ? 0 : Math.round((usedFood.c * usedG) / 100);
+
+  return (
+    <div className="itemRow" style={{ opacity: skipped ? 0.5 : 1 }}>
+      <div className="itemMain">
+        <div className="itemLeft" onClick={() => setOpen(!open)}>
+          <div className="itemName">{subbed && "↻ "}{usedFood.name}</div>
+          <div className="itemSub">Prescribed: {item.g}g of {food.name}{subbed && " (substituted)"}</div>
+        </div>
+        <div className="itemRight" onClick={() => setOpen(!open)}>
+          <div className="itemGrams">{usedG}g</div>
+          <div className="itemMacroPair">
+            <span className="pTotal">{p}g</span> / <span className="pAbs">{pAbs}g abs</span><br />{c} kcal
+          </div>
+        </div>
+      </div>
+      <div className="itemActs">
+        {!skipped && !itemLog.confirmed && <button className="itemActBtn primary" onClick={() => onLog({ confirmed: true })}>✓ Ate as is</button>}
+        {!skipped && <button className="itemActBtn" onClick={() => setOpen(true)}>Modify</button>}
+        {!skipped && <button className="itemActBtn" onClick={() => setShowSub(true)}>Substitute</button>}
+        {!skipped && <button className="itemActBtn danger" onClick={() => onLog({ skip: true })}>Skip</button>}
+        {skipped && <button className="itemActBtn" onClick={() => onLog({ skip: false })}>Restore</button>}
+      </div>
+      {open && (
+        <div className="itemExp">
+          <div className="itemExpRow">
+            <div>
+              <label className="itemExpLabel">Quantity (g)</label>
+              <input type="number" min="0" className="itemExpInput" value={usedG} onChange={(e) => onLog({ actualG: parseInt(e.target.value) || 0, confirmed: true })} />
+            </div>
+            <div>
+              <label className="itemExpLabel">Currently: {usedFood.name}</label>
+              <button className="itemActBtn" onClick={() => setShowSub(true)} style={{ width: "100%" }}>Change food →</button>
+            </div>
+          </div>
+          <div style={{ marginTop: 8, fontSize: 12, color: "var(--muted)" }}>
+            Per 100g: {usedFood.p}g protein ({usedFood.pAbs}g absorbable, PDCAAS {usedFood.pdcaas}), {usedFood.c} kcal · <button style={{ color: "var(--mint-deep)", textDecoration: "underline", padding: 0 }} onClick={() => onEditFood({ key: usedKey, food: usedFood, isNew: false })}>edit values</button>
+          </div>
+        </div>
+      )}
+      {showSub && (
+        <FoodPicker foodDb={foodDb} onPick={(fk, g) => { onLog({ subKey: fk, actualG: g, confirmed: true }); setShowSub(false); }} onEditFood={onEditFood} onCancel={() => setShowSub(false)} defaultGrams={usedG} title="Substitute with:" />
+      )}
+    </div>
+  );
+}
+
+// ============================================================
+// FOOD PICKER WITH SEARCH
+// ============================================================
+function FoodPicker({ foodDb, onPick, onEditFood, onCancel, defaultGrams = 50, title }) {
+  const [query, setQuery] = useState("");
+  const [picked, setPicked] = useState(null);
+  const [grams, setGrams] = useState(defaultGrams);
+
+  const results = useMemo(() => {
+    if (!query.trim()) return Object.entries(foodDb).slice(0, 8);
+    const q = query.toLowerCase().trim();
+    return Object.entries(foodDb)
+      .filter(([k, v]) => v.name.toLowerCase().includes(q) || v.category.toLowerCase().includes(q))
+      .slice(0, 30);
+  }, [query, foodDb]);
+
+  return (
+    <div className="foodPicker">
+      {title && <div style={{ fontSize: 11.5, fontWeight: 700, color: "var(--muted)", marginBottom: 8, letterSpacing: "0.06em", textTransform: "uppercase" }}>{title}</div>}
+      <input className="foodSearch" type="text" placeholder="Search foods (e.g. roasted peanut, sprouts, paneer)…" value={query} onChange={(e) => setQuery(e.target.value)} autoFocus />
+      <div className="foodResults">
+        {results.map(([k, v]) => (
+          <div key={k} className="foodResult" style={picked === k ? { background: "var(--lemon-soft)" } : {}} onClick={() => setPicked(k)}>
+            <div style={{ flex: 1, minWidth: 0 }}>
+              <div className="frName">{v.name}</div>
+              <div className="frCat">{v.category}</div>
+            </div>
+            <div className="frP">{v.p}g · {v.c}kcal</div>
+          </div>
+        ))}
+        {results.length === 0 && <div style={{ padding: 14, color: "var(--muted)", fontSize: 13 }}>No matches. Try a different word or add a custom food.</div>}
+      </div>
+      {picked && (
+        <div className="foodAmt">
+          <span style={{ fontSize: 12, color: "var(--muted)" }}>How many grams?</span>
+          <input type="number" min="0" value={grams} onChange={(e) => setGrams(parseInt(e.target.value) || 0)} />
+          <button onClick={() => onPick(picked, grams)} disabled={!grams}>Add</button>
+        </div>
+      )}
+      <button className="customLink" onClick={() => onEditFood({ key: null, food: { name: "", category: "Custom", p: 0, c: 0 }, isNew: true })}>+ Can't find it? Add custom food</button>
+      <button className="customLink" style={{ color: "var(--muted)" }} onClick={onCancel}>Cancel</button>
+    </div>
+  );
+}
+
+// ============================================================
+// FOOD EDIT MODAL
+// ============================================================
+function FoodEditModal({ entry, foodDb, state, updateState, onClose, showToast }) {
+  const [name, setName] = useState(entry.food.name);
+  const [category, setCategory] = useState(entry.food.category);
+  const [p, setP] = useState(entry.food.p);
+  const [c, setC] = useState(entry.food.c);
+
+  const trimmedName = name.trim().toLowerCase();
+  const duplicate = useMemo(() => {
+    if (!trimmedName) return null;
+    for (const [k, v] of Object.entries(foodDb)) {
+      if (k === entry.key) continue; // don't flag the food we're currently editing
+      if (v.name.trim().toLowerCase() === trimmedName) return { key: k, food: v };
+    }
+    return null;
+  }, [trimmedName, foodDb, entry.key]);
+
+  function save() {
+    if (!name.trim() || isNaN(parseFloat(p)) || isNaN(parseFloat(c))) {
+      showToast("Please fill all fields");
+      return;
+    }
+    if (entry.isNew && duplicate) {
+      showToast("Duplicate name — please rename or edit the existing food");
+      return;
+    }
+    const key = entry.key || `custom_${Date.now()}`;
+    const food = { name: name.trim(), category, p: parseFloat(p), c: parseFloat(c) };
+    updateState(s => ({ ...s, foods: { ...s.foods, [key]: food } }));
+    showToast(entry.isNew ? "Food added" : "Food updated");
+    onClose();
+  }
+
+  function deleteFood() {
+    if (entry.isNew) { onClose(); return; }
+    if (!confirm("Delete this food? It will be removed from your database.")) return;
+    updateState(s => {
+      const foods = { ...s.foods };
+      delete foods[entry.key];
+      // If it was an override of a seed food, this restores the seed
+      return { ...s, foods };
+    });
+    showToast("Food removed");
+    onClose();
+  }
+
+  const cats = ["Dairy", "Soy", "Dal/Legumes", "Grains", "Breakfast", "Sabzi", "Salad", "Fruit", "Nuts/Seeds", "Snack", "Beverage", "Fats", "Custom"];
+
+  return (
+    <div className="modal" onClick={(e) => e.target === e.currentTarget && onClose()}>
+      <div className="modalCard">
+        <h3>{entry.isNew ? "Add custom food" : "Edit food"}</h3>
+        {duplicate && entry.isNew && (
+          <div className="dupWarn">⚠ A food called "{duplicate.food.name}" already exists. <button style={{ textDecoration: "underline", color: "var(--coral)", padding: 0, fontWeight: 700 }} onClick={() => { setName(""); }}>Clear name</button></div>
+        )}
+        <div className="formField">
+          <label>Food name</label>
+          <input type="text" value={name} onChange={(e) => setName(e.target.value)} placeholder="e.g. mom's chivda, neighbor's dahi" />
+        </div>
+        <div className="formField">
+          <label>Category</label>
+          <select value={category} onChange={(e) => setCategory(e.target.value)}>
+            {cats.map(c => <option key={c} value={c}>{c}</option>)}
+          </select>
+        </div>
+        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8 }}>
+          <div className="formField">
+            <label>Protein / 100g</label>
+            <input type="number" step="0.1" className="mono" value={p} onChange={(e) => setP(e.target.value)} />
+          </div>
+          <div className="formField">
+            <label>Calories / 100g</label>
+            <input type="number" step="1" className="mono" value={c} onChange={(e) => setC(e.target.value)} />
+          </div>
+        </div>
+        <div style={{ fontSize: 11.5, color: "var(--muted)", marginBottom: 12 }}>
+          Absorbable protein will be: {Math.round(parseFloat(p) * (PDCAAS[category] || 0.65) * 10) / 10}g (PDCAAS {PDCAAS[category] || 0.65})
+        </div>
+        <div className="modalBtnRow">
+          {!entry.isNew && <button className="modalBtn danger" onClick={deleteFood}>Delete</button>}
+          {entry.isNew && <button className="modalBtn cancel" onClick={onClose}>Cancel</button>}
+          <button className="modalBtn primary" onClick={save}>Save</button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+// ============================================================
+// WEEK / ALL DAYS VIEW
+// ============================================================
+function WeekView({ state, updateState }) {
+  function pick(n) {
+    updateState(s => ({ ...s, currentDay: n, view: "today" }));
+  }
+  return (
+    <>
+      <div style={{ padding: "20px 14px 6px" }}>
+        <h2 style={{ fontSize: 24, fontWeight: 800, margin: 0, letterSpacing: "-0.01em" }}>All 90 days</h2>
+        <div style={{ fontSize: 13, color: "var(--muted)", marginTop: 4 }}>Tap any day to view and log it</div>
+      </div>
+      <div className="weekList">
+        {Array.from({ length: 13 }, (_, i) => i + 1).map(w => {
+          const days = SCHEDULE.filter(d => d.w === w);
+          const phase = getPhase(w);
+          const isDeload = days[0]?.isDeload;
+          const done = days.filter(d => state.dayLogs[d.n]?.complete).length;
+          return (
+            <div key={w} className="weekBlock">
+              <div className="weekBlockHead">
+                <span className="wbNum">W{w}</span>
+                <span className="wbPhase">{phase.name}</span>
+                {isDeload && <span className="wbDeload">DELOAD</span>}
+                <span className="wbProgress">{done}/{days.length}</span>
+              </div>
+              <div className="wbDays">
+                {days.map(d => {
+                  const log = state.dayLogs[d.n];
+                  return (
+                    <button key={d.n} onClick={() => pick(d.n)} className={`wbDay ${d.n === state.currentDay ? "current" : ""} ${log?.complete ? "complete" : ""}`}>
+                      <div className="wbDayNum">{d.n}</div>
+                      <div className="wbDayDow">{DOW[d.dow]}</div>
+                      <div className="wbDayType">{d.type === "Upper Power" ? "U.Pow" : d.type === "Legs + Yoga" ? "L+Y" : d.type === "Conditioning" ? "Cond" : d.type}</div>
+                      {log?.complete && <div className="wbDayCheck">✓</div>}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </>
+  );
+}
+
+// ============================================================
+// STATS / MEASUREMENTS / PRs / SUMMARY / STREAK
+// ============================================================
+function StatsView({ state, updateState, foodDb, showToast }) {
+  const [showLogMeasure, setShowLogMeasure] = useState(false);
+
+  const ms = state.measurements || [];
+  const latest = ms[ms.length - 1];
+  const previous = ms[ms.length - 2];
+
+  function delta(field) {
+    if (!latest || !previous) return null;
+    const d = (latest[field] || 0) - (previous[field] || 0);
+    return Math.round(d * 10) / 10;
+  }
+
+  // Weekly summary — past 7 days
+  const summary = useMemo(() => {
+    const today = state.currentDay;
+    const start = Math.max(1, today - 6);
+    let protTotal = 0, daysCounted = 0, workoutsDone = 0, workoutsScheduled = 0, routineHitDays = 0;
+    for (let n = start; n <= today; n++) {
+      const day = SCHEDULE.find(d => d.n === n);
+      if (!day) continue;
+      const log = state.dayLogs[n];
+      if (log?.complete) workoutsDone++;
+      if (day.type !== "Rest") workoutsScheduled++;
+      // protein for that day
+      if (log) {
+        const meals = mealsFor(day);
+        let p = 0;
+        meals.forEach((slot, si) => {
+          const sl = log.meals?.[`s${si}`] || { items: {}, extras: [] };
+          slot.items.forEach((item, ii) => {
+            const il = sl.items?.[ii] || {};
+            if (il.skip) return;
+            const fk = il.subKey || item.f;
+            const g = il.actualG !== undefined ? il.actualG : item.g;
+            const f = foodDb[fk]; if (f) p += (f.p * g) / 100;
+          });
+          (sl.extras || []).forEach(ex => { const f = foodDb[ex.foodKey]; if (f) p += (f.p * ex.grams) / 100; });
+        });
+        if (p > 0) { protTotal += p; daysCounted++; }
+        // routine
+        const rDone = ROUTINE.filter(r => log.routine?.[r.id]).length;
+        if (rDone === ROUTINE.length) routineHitDays++;
+      }
+    }
+    return {
+      avgProt: daysCounted > 0 ? Math.round(protTotal / daysCounted) : 0,
+      daysCounted,
+      workoutsDone, workoutsScheduled,
+      routineHitDays,
+    };
+  }, [state.currentDay, state.dayLogs, foodDb]);
+
+  const prs = state.prs || {};
+  const prList = Object.entries(prs).sort((a, b) => b[1].load - a[1].load);
+
+  // Streak — last 30 days
+  const today = state.currentDay;
+  const streakDays = Array.from({ length: 30 }, (_, i) => today - 29 + i).filter(n => n >= 1 && n <= 90);
+  const completedStreak = (() => {
+    let count = 0;
+    for (let n = today; n >= 1; n--) {
+      if (state.dayLogs[n]?.complete) count++;
+      else break;
+    }
+    return count;
+  })();
+
+  return (
+    <>
+      <div className="summaryHead">
+        <h2>Stats & progress</h2>
+        <div className="sh-sub">Body · personal records · weekly summary · streak</div>
+      </div>
+
+      <div className="summaryGrid">
+        <div className="summaryCard">
+          <div className="scLbl">Avg protein</div>
+          <div className="scVal">{summary.avgProt}g</div>
+          <div className="scSub">last 7 days · {summary.daysCounted} logged</div>
+        </div>
+        <div className="summaryCard">
+          <div className="scLbl">Workouts hit</div>
+          <div className="scVal">{summary.workoutsDone}/{summary.workoutsScheduled}</div>
+          <div className="scSub">last 7 days</div>
+        </div>
+        <div className="summaryCard">
+          <div className="scLbl">All routine days</div>
+          <div className="scVal">{summary.routineHitDays}/7</div>
+          <div className="scSub">routine fully checked</div>
+        </div>
+        <div className="summaryCard">
+          <div className="scLbl">Current streak</div>
+          <div className="scVal">{completedStreak}</div>
+          <div className="scSub">days in a row</div>
+        </div>
+      </div>
+
+      <div className="measureCard">
+        <div className="measureHead">Body measurements</div>
+        {!latest && <div style={{ color: "var(--muted)", fontSize: 13.5, marginBottom: 12 }}>No measurements logged yet. Tap below to add your first reading.</div>}
+        {latest && (
+          <div className="measureGrid">
+            {[
+              ["weight", "Weight", "kg"],
+              ["chest", "Chest", "cm"],
+              ["waist", "Waist", "cm"],
+              ["hip", "Hip", "cm"],
+              ["arm", "Arm", "cm"],
+              ["thigh", "Thigh", "cm"],
+            ].map(([f, lbl, unit]) => {
+              const d = delta(f);
+              return (
+                <div key={f} className="measureItem">
+                  <div className="mLbl">{lbl}</div>
+                  <div className="mVal">{latest[f] ? `${latest[f]}${unit}` : "—"}</div>
+                  {d !== null && d !== 0 && <div className={`mDelta ${d > 0 ? "up" : "down"}`}>{d > 0 ? "+" : ""}{d}{unit}</div>}
+                </div>
+              );
+            })}
+          </div>
+        )}
+        {ms.length >= 2 && <WeightChart measurements={ms} />}
+        <button className="logMeasureBtn" onClick={() => setShowLogMeasure(true)}>+ Log measurements today</button>
+        {showLogMeasure && <MeasureLogModal onClose={() => setShowLogMeasure(false)} onSave={(m) => { updateState(s => ({ ...s, measurements: [...(s.measurements || []), m] })); showToast("Measurements saved"); setShowLogMeasure(false); }} latest={latest} />}
+      </div>
+
+      <div className="section">
+        <div className="secHead">
+          <h2>Personal records</h2>
+          <div className="secSub">Best lifts logged so far · auto-tracked when you log a session</div>
+        </div>
+        <div className="prList">
+          {prList.length === 0 && <div style={{ padding: "16px 18px", color: "var(--muted)", fontSize: 13.5 }}>No PRs yet. Log your actual loads on workout days — your top lifts will appear here.</div>}
+          {prList.map(([k, pr]) => (
+            <div key={k} className="prRow">
+              <div style={{ flex: 1, minWidth: 0 }}>
+                <div className="prName">{pr.name}</div>
+                <div className="prDetail">{pr.reps} reps · Day {pr.dayNum} · {pr.date}</div>
+              </div>
+              <div className="prValue">{pr.load}kg</div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div className="streakCal">
+        <div className="streakCalHead">
+          <div>
+            <div className="streakCalNum">{completedStreak}</div>
+            <div className="streakCalLbl">Day streak</div>
+          </div>
+          <div style={{ textAlign: "right" }}>
+            <div className="streakCalNum">{Object.values(state.dayLogs).filter(l => l.complete).length}</div>
+            <div className="streakCalLbl">Total days logged</div>
+          </div>
+        </div>
+        <div className="streakDots">
+          {streakDays.map(n => {
+            const log = state.dayLogs[n];
+            const cls = log?.complete ? "complete" : (log?.exercises && Object.keys(log.exercises).length > 0) ? "partial" : "";
+            return <div key={n} className={`streakDay ${cls}`} title={`Day ${n}`}>{n}</div>;
+          })}
+        </div>
+      </div>
+    </>
+  );
+}
+
+function WeightChart({ measurements }) {
+  const data = measurements.filter(m => m.weight).slice(-20); // last 20 entries
+  if (data.length < 2) return null;
+  const w = 300, h = 80, pad = 6;
+  const weights = data.map(d => d.weight);
+  const min = Math.min(...weights) - 0.5;
+  const max = Math.max(...weights) + 0.5;
+  const range = max - min || 1;
+  const step = (w - pad * 2) / (data.length - 1);
+  const pts = data.map((d, i) => {
+    const x = pad + i * step;
+    const y = h - pad - ((d.weight - min) / range) * (h - pad * 2);
+    return [x, y];
+  });
+  const path = pts.map(([x, y], i) => `${i === 0 ? "M" : "L"}${x.toFixed(1)},${y.toFixed(1)}`).join(" ");
+  return (
+    <div style={{ marginTop: 14 }}>
+      <div style={{ fontSize: 10.5, color: "var(--muted)", fontWeight: 700, letterSpacing: "0.06em", textTransform: "uppercase", marginBottom: 6 }}>Weight trend</div>
+      <svg viewBox={`0 0 ${w} ${h}`} width="100%" height={h}>
+        <path d={path} fill="none" stroke="var(--mint-deep)" strokeWidth="1.8" />
+        {pts.map(([x, y], i) => <circle key={i} cx={x} cy={y} r="2.5" fill="var(--mint-deep)" />)}
+      </svg>
+      <div style={{ display: "flex", justifyContent: "space-between", fontSize: 10, color: "var(--muted)", fontFamily: "ui-monospace, monospace" }}>
+        <span>{data[0].weight}kg</span>
+        <span>{data[data.length - 1].weight}kg</span>
+      </div>
+    </div>
+  );
+}
+
+function MeasureLogModal({ onClose, onSave, latest }) {
+  const [m, setM] = useState({
+    date: new Date().toISOString().slice(0, 10),
+    weight: latest?.weight || "",
+    chest: latest?.chest || "",
+    waist: latest?.waist || "",
+    hip: latest?.hip || "",
+    arm: latest?.arm || "",
+    thigh: latest?.thigh || "",
+  });
+  return (
+    <div className="modal" onClick={(e) => e.target === e.currentTarget && onClose()}>
+      <div className="modalCard">
+        <h3>Log measurements</h3>
+        <div className="formField"><label>Date</label><input type="date" value={m.date} onChange={(e) => setM({ ...m, date: e.target.value })} /></div>
+        {[
+          ["weight", "Weight (kg)"],
+          ["chest", "Chest (cm)"],
+          ["waist", "Waist (cm)"],
+          ["hip", "Hip (cm)"],
+          ["arm", "Arm (cm, flexed)"],
+          ["thigh", "Thigh (cm)"],
+        ].map(([f, lbl]) => (
+          <div key={f} className="formField">
+            <label>{lbl}</label>
+            <input type="number" step="0.1" className="mono" value={m[f]} onChange={(e) => setM({ ...m, [f]: e.target.value })} />
+          </div>
+        ))}
+        <div className="modalBtnRow">
+          <button className="modalBtn cancel" onClick={onClose}>Cancel</button>
+          <button className="modalBtn primary" onClick={() => onSave({
+            date: m.date,
+            weight: parseFloat(m.weight) || undefined,
+            chest: parseFloat(m.chest) || undefined,
+            waist: parseFloat(m.waist) || undefined,
+            hip: parseFloat(m.hip) || undefined,
+            arm: parseFloat(m.arm) || undefined,
+            thigh: parseFloat(m.thigh) || undefined,
+          })}>Save</button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+// ============================================================
+// YOGA VIEW
+// ============================================================
+function YogaView() {
+  return (
+    <>
+      <div style={{ padding: "20px 14px 6px" }}>
+        <h2 style={{ fontSize: 24, fontWeight: 800, margin: 0, letterSpacing: "-0.01em" }}>Yoga & pranayam</h2>
+        <div style={{ fontSize: 13, color: "var(--muted)", marginTop: 4 }}>Daily sequence + breathing practices for energy and mental freshness</div>
+      </div>
+
+      <div className="section">
+        <div className="secHead">
+          <h2>Morning pranayam · energy</h2>
+          <div className="secSub">Do these on rising · before your wake-up water settles</div>
+        </div>
+        <div className="yogaSeq">
+          {PRANAYAM_MORNING.map((y, i) => (
+            <div key={i} className="yogaStep">
+              <div className="ysDur">{y.dur}</div>
+              <div className="ysName">{y.name}</div>
+              <div className="ysDesc">{y.desc}</div>
+              <div className="ysBenefit">→ {y.benefit}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div className="section">
+        <div className="secHead">
+          <h2>Daily yoga sequence</h2>
+          <div className="secSub">15-20 min · every day including rest days · the flexibility commitment</div>
+        </div>
+        <div className="yogaSeq">
+          {YOGA_DAILY.map((y, i) => (
+            <div key={i} className="yogaStep">
+              <div className="ysDur">{y.dur}</div>
+              <div className="ysName">{y.name}</div>
+              <div className="ysDesc">{y.desc}</div>
+              <div className="ysBenefit">→ {y.benefit}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div className="section">
+        <div className="secHead">
+          <h2>Evening pranayam · mental freshness</h2>
+          <div className="secSub">Calming breath · helps wind down before bed (your late-night phone habit fix)</div>
+        </div>
+        <div className="yogaSeq">
+          {PRANAYAM_EVENING.map((y, i) => (
+            <div key={i} className="yogaStep">
+              <div className="ysDur">{y.dur}</div>
+              <div className="ysName">{y.name}</div>
+              <div className="ysDesc">{y.desc}</div>
+              <div className="ysBenefit">→ {y.benefit}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </>
+  );
+}
+
+// ============================================================
+// FOODS VIEW
+// ============================================================
+function FoodsView({ foodDb, onEdit }) {
+  const [query, setQuery] = useState("");
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return Object.entries(foodDb).filter(([k, v]) => !q || v.name.toLowerCase().includes(q) || v.category.toLowerCase().includes(q));
+  }, [query, foodDb]);
+  const grouped = useMemo(() => {
+    const g = {};
+    filtered.forEach(([k, v]) => { if (!g[v.category]) g[v.category] = []; g[v.category].push([k, v]); });
+    return g;
+  }, [filtered]);
+
+  return (
+    <>
+      <div style={{ padding: "20px 14px 6px" }}>
+        <h2 style={{ fontSize: 24, fontWeight: 800, margin: 0, letterSpacing: "-0.01em" }}>Food database</h2>
+        <div style={{ fontSize: 13, color: "var(--muted)", marginTop: 4 }}>{Object.keys(foodDb).length} foods · tap any to edit values · per 100g</div>
+      </div>
+      <div className="foodsHeader">
+        <input className="foodSearchBig" type="text" placeholder="Search… (e.g. boiled peanut, sprout, ragi)" value={query} onChange={(e) => setQuery(e.target.value)} />
+        <div className="foodsHelp">Edit any food if you have better data. PDCAAS = how much of the protein your body absorbs.</div>
+      </div>
+      <button className="addFoodBtn" onClick={() => onEdit({ key: null, food: { name: "", category: "Custom", p: 0, c: 0 }, isNew: true })}>+ Add new food</button>
+      {Object.entries(grouped).map(([cat, items]) => (
+        <div key={cat} className="foodCatBlock">
+          <div className="foodCatTitle">{cat} · {items.length}</div>
+          <div className="foodTableHdr"><span>Food</span><span className="right">PROTEIN</span><span className="right">KCAL</span><span></span></div>
+          {items.map(([k, v]) => (
+            <div key={k} className="foodEntry">
+              <div className="feName">{v.name}<div style={{ fontSize: 10.5, color: "var(--muted)", marginTop: 2 }}>{v.pAbs}g absorbable · PDCAAS {v.pdcaas}</div></div>
+              <div className="right feP">{v.p}g</div>
+              <div className="right feC">{v.c}</div>
+              <button className="feEdit" onClick={() => onEdit({ key: k, food: v, isNew: false })}>✎</button>
+            </div>
+          ))}
+        </div>
+      ))}
+      {filtered.length === 0 && <div style={{ padding: 30, textAlign: "center", color: "var(--muted)" }}>No matches. Try another search or add a custom food.</div>}
+    </>
+  );
+}
+
+// ============================================================
+// TIMER OVERLAY
+// ============================================================
+function TimerOverlay({ timer, setTimer }) {
+  const m = Math.floor(timer.secondsLeft / 60);
+  const s = timer.secondsLeft % 60;
+  return (
+    <div className="timerOverlay" onClick={(e) => e.target === e.currentTarget && setTimer(null)}>
+      <div className="timerBox">
+        <div className="timerTitle">Rest timer</div>
+        <div className="timerBig">{m}:{String(s).padStart(2, "0")}</div>
+        <div className="timerControls">
+          <button className="timerCtrlBtn" onClick={() => setTimer(t => ({ ...t, secondsLeft: t.secondsLeft + 15 }))}>+15s</button>
+          <button className="timerCtrlBtn" onClick={() => setTimer(t => ({ ...t, secondsLeft: Math.max(0, t.secondsLeft - 15) }))}>−15s</button>
+          <button className="timerCtrlBtn" onClick={() => setTimer({ ...timer, secondsLeft: timer.originalSeconds })}>Reset</button>
+        </div>
+        <button className="timerCloseBtn" onClick={() => setTimer(null)}>Stop</button>
+      </div>
+    </div>
+  );
+}
+
+// ============================================================
+// MOUNT
+// ============================================================
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(<App />);
+</script>
+</body>
+</html>
